@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<script>try{var t=localStorage.getItem("rk-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rayan Khan</title>
+<meta name="description" content="Rayan Khan, mechanical engineer (B.Sc., CUET): composites, lithium-ion batteries and machine learning for materials.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rayan Khan · Mechanical Engineer">
+<meta property="og:description" content="Mechanical engineer (B.Sc., CUET): composites, lithium-ion batteries and machine learning for materials. Applying for a funded MS or PhD, Fall 2027.">
+<meta property="og:url" content="https://rayankhan49.github.io/">
+<meta property="og:image" content="https://rayankhan49.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rayan Khan · Mechanical Engineer">
+<meta name="twitter:description" content="Mechanical engineer (B.Sc., CUET): composites, lithium-ion batteries and machine learning for materials. Applying for a funded MS or PhD, Fall 2027.">
+<meta name="twitter:image" content="https://rayankhan49.github.io/img/og.jpg">
+<meta name="theme-color" content="#0c1220">
+<link rel="canonical" href="https://rayankhan49.github.io/">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE  personal academic site for professors reviewing a grad applicant: precise, confident, quiet
+   IDEA   a mechanical engineering drawing sheet: frame, dimension lines, title block, parts list, revision table
+   PICTURE the portrait as a dimensioned view, with the drawing's title block carrying the key figures; GPA as a stepped section
+   COLOUR white drafting sheet, black linework, drafting blue for the working colour, markup red for the one result in each figure
+   TYPE   Barlow Condensed (technical lettering) + IBM Plex Sans
+   LAYOUT laptop: name and lead left, dimensioned photo right, title block full width beneath; phone: name, photo, title block stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1220);--ink:light-dark(#111418,#e8ecf4);--mute:light-dark(#545d69,#a3adbe);--line:light-dark(#111418,#c9d2e3);--hair:light-dark(#d6dae0,#26304a);--blue:light-dark(#1d3fd8,#86a0ff);--blue-soft:light-dark(#e8ecfd,#18224a);--red:light-dark(#d8361c,#ff7759);--card:light-dark(#ffffff,#111a2e);--cu:light-dark(#a9532c,#e7a27a);--cu-soft:light-dark(#f6e7de,#3a2419);--glass:light-dark(rgba(255,255,255,.58),rgba(22,30,50,.55));--glass-hi:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.22));--glass-edge:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.14));--sheet:light-dark(rgba(255,255,255,.9),rgba(12,18,32,.88));--bgimg:url(img/bg-light.jpg);--spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.9%,.938 16.7%,1.017,1.077,1.121,1.149 24.3%,1.159,1.163,1.161,1.154 29.9%,1.129 32.8%,1.051 39.6%,1.017 43.1%,.991,.977 51%,.974 53.8%,.975 57.1%,.997 69.8%,1.003 76.9%,1.004 83.8%,1);--press:cubic-bezier(.3,.7,.4,1)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--bgimg:url(img/bg-dark.jpg)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bgimg:url(img/bg-dark.jpg)}}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--bgimg) center/cover no-repeat}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(1.7);backdrop-filter:blur(16px) saturate(1.7);border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-hi),inset 0 -1px 0 rgba(0,0,0,.04),0 10px 28px -16px rgba(20,30,60,.45)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18.5px/1.62 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-underline-offset:3px}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.sheet{border:1.5px solid var(--line);margin:max(2vw,10px);position:relative;background:var(--sheet);box-shadow:0 30px 60px -40px rgba(20,30,60,.5)}
+.ticks{position:absolute;left:0;right:0;top:-1px;height:8px;background:repeating-linear-gradient(90deg,var(--line) 0 1.5px,transparent 1.5px 12.5%);pointer-events:none}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 62%,transparent);-webkit-backdrop-filter:blur(18px) saturate(1.8);backdrop-filter:blur(18px) saturate(1.8);border-bottom:1px solid color-mix(in srgb,var(--line) 18%,transparent);box-shadow:inset 0 1px 0 color-mix(in srgb,#fff 70%,transparent)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+nav b{font:700 20px "Barlow Condensed",sans-serif;white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto;position:relative}
+.pill{position:absolute;left:0;top:50%;height:36px;margin-top:-18px;border-radius:18px;background:var(--glass);-webkit-backdrop-filter:blur(10px) saturate(1.8);backdrop-filter:blur(10px) saturate(1.8);border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-hi),inset 0 0 0 1px color-mix(in srgb,var(--cu) 35%,transparent),0 4px 12px -6px rgba(20,30,60,.4);transition:transform .55s var(--spring),width .55s var(--spring);pointer-events:none;z-index:0;width:0}
+.links a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;font-size:17.5px;border-radius:18px;position:relative;z-index:1;transition:transform .45s var(--spring)}
+.links a:hover{color:var(--blue)}.links a:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.links a.on{color:var(--cu);font-weight:600}
+.links a:active{transform:scale(.9);transition:transform .12s var(--press)}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(60px,9vw,112px);font-weight:700;letter-spacing:-.02em}
+.lead{font-size:20.5px;margin:18px 0 22px;color:var(--ink)}
+.role{font:600 24px/1.25 "Barlow Condensed",sans-serif;color:var(--ink);margin-top:12px}
+.rot{display:inline-block;color:var(--blue);position:relative;white-space:nowrap}
+.rot::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--cu);transform-origin:left;animation:ul 2.8s var(--spring) infinite}
+.rot.out{animation:rout .32s cubic-bezier(.5,0,.75,0) forwards}.rot.in{animation:rin .7s var(--spring) both}
+@keyframes rout{to{opacity:0;transform:translateY(-.6em) scaleY(.8);filter:blur(3px)}}
+@keyframes rin{from{opacity:0;transform:translateY(.7em) scaleY(1.25);filter:blur(3px)}to{opacity:1;transform:none;filter:none}}
+@keyframes ul{0%{transform:scaleX(0)}25%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500;border-radius:22px;transition:transform .55s var(--spring),background .2s,box-shadow .3s;will-change:transform}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 14px -8px rgba(0,0,0,.35)}
+.btn:active{transform:scale(.92);transition:transform .12s var(--press)}
+.btn.cu{background:var(--cu);border-color:var(--cu);color:light-dark(#fff,#1d0f07)}
+.btn.gl{background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(1.7);backdrop-filter:blur(14px) saturate(1.7);border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-hi),0 6px 18px -12px rgba(20,30,60,.5)}
+.btn{position:relative;overflow:hidden}.btn::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.5),transparent 55%);opacity:0;transition:opacity .3s}.btn:hover::after{opacity:1}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:light-dark(#fff,#0c1220)}
+.btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.addr{font-size:16.5px;color:var(--mute);margin-top:12px}
+.view{position:relative;padding:0}
+.view .shine{position:relative;overflow:hidden;display:block}
+.view .shine::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.5) 48%,rgba(255,255,255,.08) 54%,transparent 60%);transform:translateX(-80%);animation:sheen 2.4s .6s cubic-bezier(.5,0,.2,1) both;pointer-events:none;mix-blend-mode:soft-light}
+@keyframes sheen{to{transform:translateX(80%)}}
+.view img{border:1.5px solid var(--line);aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;width:100%;height:auto;max-height:640px}
+.dim{position:absolute;display:flex;align-items:center;gap:8px;font-size:15.5px;color:var(--mute);white-space:nowrap}
+.dim i{flex:1;height:1px;background:var(--line);position:relative}
+.dim.h{top:6px;left:34px;right:0}
+.dim.h i:first-child::before,.dim.h i:last-child::after{content:"";position:absolute;top:-4px;border:4.5px solid transparent}
+.dim.h i:first-child::before{left:0;border-right:8px solid var(--line);border-left:0}
+.dim.h i:last-child::after{right:0;border-left:8px solid var(--line);border-right:0}
+.dim.v{left:0;top:34px;bottom:0;width:22px;flex-direction:column}
+.dim.v i{width:1px;height:auto;flex:1}
+.dim.v span{writing-mode:vertical-rl;transform:rotate(180deg)}
+.dim.v i:first-child::before,.dim.v i:last-child::after{content:"";position:absolute;left:-4px;border:4.5px solid transparent}
+.dim.v i:first-child::before{top:0;border-bottom:8px solid var(--line);border-top:0}
+.dim.v i:last-child::after{bottom:0;border-top:8px solid var(--line);border-bottom:0}
+.tblock{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1.5px solid var(--line);margin-top:clamp(28px,4vw,48px)}
+.tblock div{padding:12px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.tblock small{display:block;font-size:15.5px;color:var(--mute)}
+.tblock strong{display:block;font:600 clamp(24px,2.6vw,30px)/1.15 "Barlow Condensed",sans-serif;white-space:nowrap}
+.tblock span{display:block;font-size:16.5px;color:var(--mute)}
+.sec{border-top:1.5px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:end;margin-bottom:30px}
+.head p{color:var(--mute);margin:0}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,36px)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:17.5px}
+th,td{text-align:left;padding:10px 12px;border:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--blue-soft)}
+td.n{width:3em;text-align:right;font-variant-numeric:tabular-nums}
+.proj{border:1.5px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px;background:var(--card);transition:transform .6s var(--spring),box-shadow .4s}
+.proj:hover{transform:translateY(-4px);box-shadow:0 18px 30px -22px rgba(20,30,60,.5)}
+.meta{font-size:16.5px;color:var(--mute)}
+.proj ul{margin:0;padding-left:18px}
+.proj li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:15.5px;border:1px solid var(--hair);padding:2px 8px;border-radius:2px;color:var(--mute)}
+.mini{border-top:1px dashed var(--hair);padding-top:14px;margin-top:4px}
+.mini h4{margin:0 0 10px;font-size:17.5px;font-weight:600}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:16.5px;margin-bottom:8px}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.track{position:relative;height:18px;background:var(--blue-soft)}
+.bar{position:absolute;top:0;bottom:0;background:var(--blue)}
+.bar.hot{background:var(--red)}
+.zero,.limit{position:absolute;top:-5px;bottom:-5px;width:1.5px;background:var(--ink)}
+.limit{background:var(--red)}
+.note{font-size:15.5px;color:var(--mute);margin-top:6px}
+.bands .row{grid-template-columns:6.5em minmax(0,1fr) 3em;margin-bottom:14px;font-size:17px}.bands .track{height:24px;border-radius:12px;overflow:hidden}.bands .bar{border-radius:12px}.bands .tot{font-weight:600}
+.bands .bar.hot{background:var(--cu)}
+.big{font:700 clamp(48px,6vw,64px)/1 "Barlow Condensed",sans-serif;color:var(--red)}
+.pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pubs li{display:grid;grid-template-columns:11em minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.st{font-size:16.5px;font-weight:600;color:var(--blue)}
+.st.rv{color:var(--red)}
+.pubs em{font-style:italic}
+.fig{position:relative;min-height:360px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:14px "IBM Plex Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:0}
+dt{color:var(--mute);font-size:17.5px}
+dd{margin:0}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:10.5em minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--hair)}
+.tl time{font-size:16.5px;color:var(--mute);white-space:nowrap}
+.tl h3{font-size:22px;margin-bottom:4px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,28px)}
+.box{border:1.5px solid var(--line);padding:20px}
+.box h3{margin-bottom:10px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin-bottom:6px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.strip figure{flex:0 0 min(78vw,400px);margin:0;scroll-snap-align:start}
+.strip button,.gal button{display:block;width:100%;padding:0;border:1.5px solid var(--line);background:#fff;cursor:zoom-in}
+.strip img{aspect-ratio:3/2;object-fit:contain;width:100%;background:#fff}
+figcaption{font-size:16.5px;color:var(--mute);margin-top:8px}
+figcaption b{color:var(--ink);font-weight:600;display:block}
+.ctl{display:flex;gap:8px;justify-content:flex-end;margin-bottom:12px}
+.ctl button{width:44px;height:44px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer;border-radius:3px}
+.ctl button:focus-visible,.strip button:focus-visible,.gal button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gal figure{margin:0}
+.gal img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.contact{background:var(--blue);color:#fff}
+.contact h2{color:#fff}
+.contact p{color:#e6eaff}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.pri{background:#fff;color:#1d3fd8}
+.contact .btn.gl{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.55);color:#fff}
+.contact .btn.cu{color:#fff}
+.contact dl{margin-top:22px}
+.contact dt{color:#c9d3ff}
+.contact a{color:#fff}
+footer{font-size:15.5px;color:var(--mute);padding:18px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+dialog{border:0;padding:0;max-width:min(94vw,1200px);max-height:92vh;background:transparent;overflow:visible}
+dialog[open] #lbImg{animation:lbin .55s var(--spring) both}
+@keyframes lbin{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:none}}
+#lbImg{touch-action:none;user-select:none;-webkit-user-drag:none;cursor:grab}
+#lbImg.snap{transition:transform .5s var(--spring),opacity .3s}
+dialog::backdrop{background:rgba(8,12,24,.86)}
+dialog img{max-height:84vh;width:auto;margin:0 auto;background:#fff}
+dialog p{color:#fff;text-align:center;margin:10px auto 0}
+dialog button{position:fixed;top:12px;right:12px;width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:22px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;font-size:22px;cursor:pointer;transition:transform .5s var(--spring)}
+dialog button:active{transform:scale(.88);transition:transform .1s}
+
+.bento{column-count:4;column-gap:12px}
+.bento[data-set=research],.bento[data-set=lead]{column-count:3}
+.ph{margin:0 0 12px;break-inside:avoid;border:1.5px solid var(--line);background:var(--card);display:block;position:relative;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--s,1));transition:transform .7s var(--spring),box-shadow .4s;will-change:transform}
+.ph.live{transition:transform .08s linear,box-shadow .3s;box-shadow:0 18px 30px -18px rgba(0,0,0,.45);z-index:2}
+.ph button{position:relative;overflow:hidden}
+.ph button::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.55),rgba(255,255,255,.12) 28%,transparent 55%);mix-blend-mode:soft-light}
+.ph.live button::after{opacity:1}
+.ph:active{--s:.96}
+.ph.pop{animation:pop .6s var(--spring) backwards}
+@keyframes pop{from{opacity:0;transform:perspective(900px) scale(.86) translateY(14px)}to{opacity:1;transform:perspective(900px) scale(1)}}
+.ph button{padding:0;border:0;background:#111;cursor:zoom-in;display:block;width:100%}
+.ph img{width:100%;height:auto;display:block}
+.ph figcaption{margin:0;padding:6px 10px;font-size:15.5px;line-height:1.35;color:var(--ink);border-top:1.5px solid var(--line);background:var(--card)}
+.ph figcaption i{font-style:normal;color:var(--blue);font-weight:600;margin-right:6px;white-space:nowrap}
+.ph button:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.ph[hidden]{display:none}
+.sub{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:40px 0 14px}
+.sub h3{font-size:28px}
+.sub p{margin:0;color:var(--mute);font-size:17.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips button{min-height:44px;padding:0 16px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px "IBM Plex Sans",sans-serif;border-radius:22px;cursor:pointer;transition:transform .55s var(--spring),background .25s,color .25s}
+.chips button:active{transform:scale(.9);transition:transform .12s var(--press)}
+.chips button{background:var(--glass);-webkit-backdrop-filter:blur(12px) saturate(1.6);backdrop-filter:blur(12px) saturate(1.6);border-color:var(--glass-edge);box-shadow:inset 0 1px 0 var(--glass-hi),0 4px 12px -8px rgba(20,30,60,.45)}
+.chips button[aria-pressed=true]{background:var(--cu);color:light-dark(#fff,#1d0f07);border-color:var(--cu)}
+.chips button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.chips b{font-weight:600;color:var(--mute);margin-left:6px}
+.chips button[aria-pressed=true] b{color:inherit;opacity:.8}
+.years{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1.5px solid var(--line)}
+.yr{border-right:1px solid var(--line);padding:14px 14px 18px;position:relative}
+.yr:last-child{border-right:0}
+.yr h3{font-size:34px;margin-bottom:10px}
+.yr ul{list-style:none;margin:0;padding:0}
+.yr li{font-size:16.5px;line-height:1.4;padding:6px 0 6px 16px;position:relative;border-top:1px dashed var(--hair)}
+.yr li::before{content:"";position:absolute;left:0;top:12px;width:9px;height:9px;border-radius:50%;background:var(--c)}
+.yr li small{display:block;color:var(--mute);font-size:15.5px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:16.5px;color:var(--mute);margin:12px 0 0}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px}
+.k-r{--c:var(--blue)}.k-i{--c:#e08a00}.k-l{--c:var(--red)}.k-s{--c:#2e9b5f}.k-a{--c:var(--ink)}
+.k-cu{--c:var(--cu)}
+.crs{list-style:none;margin:0;padding:0;display:grid;gap:8px}.crs li{line-height:1.45}.crs b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--cu);font-weight:600}
+.ph[hidden]{display:none!important}
+.bands b{font-weight:inherit;white-space:nowrap}
+.nums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:24px;border:1.5px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);counter-reset:it}
+@media (max-width:1000px){.nums{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.num{position:relative;display:flex;flex-direction:column;gap:6px;padding:18px 16px 16px;text-decoration:none;color:inherit;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0;counter-increment:it;transition:background .25s}
+.num strong{display:block;font:700 clamp(40px,4.2vw,52px)/1 "Barlow Condensed",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.num strong::after{content:"";display:block;height:1.5px;margin-top:8px;background:var(--cu);width:22px;transition:width .6s var(--spring)}
+.num span{font-size:16.5px;line-height:1.4;color:var(--mute);flex:1}
+.num em{font-style:normal;font:600 11px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--cu);opacity:0;transition:opacity .25s}
+.num em i{font-style:normal}
+.num:hover,.num:focus-visible{background:color-mix(in srgb,var(--cu) 7%,transparent)}
+.num:hover strong::after,.num:focus-visible strong::after{width:100%}
+.num:hover em,.num:focus-visible em{opacity:1}
+.num:active strong{transform:translateY(1px)}
+.num:focus-visible{outline:2px solid var(--cu);outline-offset:-4px}
+@media (hover:none){.num em{opacity:.8}}
+@media (prefers-reduced-motion:reduce){.num strong::after{transition:none}}
+.cnc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:stretch;margin-top:40px;border:1px solid var(--hair);border-radius:24px;padding:22px;background:var(--glass);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);box-shadow:inset 0 1px 0 var(--glass-hi),0 14px 34px -22px rgba(20,30,60,.55)}
+.ksh{display:flex;gap:14px;align-items:center}.ksh img{flex:none;width:66px;height:60px;object-fit:contain;background:#fff;border-radius:16px;padding:6px;box-shadow:0 6px 16px -10px rgba(0,0,0,.5)}
+.bento.stack{column-count:auto!important;display:grid!important;grid-template-columns:minmax(0,1fr)!important;min-width:0;gap:16px;align-content:start}.bento.stack .ph{margin:0;width:auto!important;height:auto!important;min-width:0;max-width:100%;flex:none!important}.bento.stack .ph img{width:100%!important;height:auto!important;object-fit:contain}
+.cnc.kou{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start}.cnc.kou>div:first-child{position:sticky;top:96px}
+@media (max-width:860px){.cnc.kou{grid-template-columns:minmax(0,1fr)}}
+.cnc .bento{column-count:2}
+#lb .nav{position:fixed;top:50%;margin-top:-28px;width:48px;height:56px;font-size:26px}
+#lbPrev{left:10px;right:auto}#lbNext{right:10px}
+@media(max-width:900px){.bento,.bento[data-set=research],.bento[data-set=lead]{column-count:3}.years{grid-template-columns:repeat(3,minmax(0,1fr))}.yr:nth-child(3){border-right:0}.yr:nth-child(-n+3){border-bottom:1px solid var(--line)}}
+@media(max-width:720px){.cnc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bento,.bento[data-set=research],.bento[data-set=lead]{column-count:2;column-gap:8px}.ph{margin-bottom:8px}.ph figcaption{font-size:15.5px;padding:5px 8px}.years{grid-template-columns:minmax(0,1fr)}.yr{border-right:0;border-bottom:1px solid var(--line)}.yr:last-child{border-bottom:0}}
+@media(max-width:1340px){nav b{display:none}.links{margin-left:0}.links a{padding:10px 9px;font-size:16.5px}}
+@media(max-width:1000px){.tblock{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.tblock{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.proj-sheet{border:1.5px solid var(--line);background:var(--card);margin-bottom:28px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.proj-sheet .stage{position:relative;border-right:1.5px solid var(--line);min-height:480px;background:radial-gradient(130% 100% at 50% 30%,#ffffff 0%,#f6f8fa 45%,#f2f4f7 70%);overflow:hidden;color-scheme:light}
+.proj-sheet .stage:has([data-tone=gate]){background:linear-gradient(180deg,#5aa7ee 0%,#8fc6f5 34%,#d7ecfb 58%,#eef6fb 66%,#e9f1e4 100%)}
+.proj-sheet .stage:has([data-tone=gate]) .vhint{color:#173a5e}
+.proj-sheet .stage .vhint{color:#5b6573}
+.proj-sheet .stage video,.proj-sheet .stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.viewer{position:absolute;inset:0;touch-action:none;cursor:grab}.viewer:active{cursor:grabbing}
+.viewer canvas{display:block;width:100%!important;height:100%!important}
+.vhint{position:absolute;left:12px;top:12px;font-size:15.5px;color:var(--mute);pointer-events:none}
+.vctl{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 12px;border-radius:24px}
+.vctl label{font-size:16.5px;font-weight:500;white-space:nowrap}
+.vctl input[type=range]{flex:1;min-width:120px;accent-color:var(--cu);height:28px}
+.vctl button{min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--glass-edge);background:var(--glass);color:var(--ink);font:500 14px "IBM Plex Sans",sans-serif;cursor:pointer;transition:transform .5s var(--spring)}
+.vctl button:active{transform:scale(.9);transition:transform .1s}
+.vctl button[aria-pressed=true]{background:var(--cu);color:light-dark(#fff,#1d0f07);border-color:var(--cu)}
+.proj-sheet .stage{color:#1d2530}.proj-sheet .stage .vctl label{color:#2b3442}.proj-sheet .stage .vctl button:not([aria-pressed=true]){color:#1d2530;background:rgba(255,255,255,.72);border-color:rgba(20,30,45,.16)}.proj-sheet .stage .vctl button[aria-pressed=true]{color:#fff}
+.vload{position:absolute;inset:0;display:grid;place-items:center;font-size:16.5px;color:var(--mute)}
+.tb{display:flex;flex-direction:column}
+.tb .tbh{padding:18px 20px;border-bottom:1.5px solid var(--line)}
+.tb .tbh h3{font-size:30px}
+.tb .tbh p{margin:8px 0 0;font-size:17.5px}
+.tb dl{grid-template-columns:7.5em minmax(0,1fr);gap:0;margin:0;font-size:16.5px}
+.tb dt,.tb dd{padding:9px 12px;border-bottom:1px solid var(--line)}
+.tb dt{border-right:1px solid var(--line);color:var(--mute);font-size:15.5px;padding-left:20px}
+.tb .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 20px}
+.tb .thumbs button{padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;aspect-ratio:4/3;overflow:hidden;transition:transform .5s var(--spring)}
+.tb .thumbs button:hover{transform:translateY(-2px)}.tb .thumbs button:active{transform:scale(.94);transition:transform .1s}
+.tb .thumbs img{width:100%;height:100%;object-fit:cover}
+.tb .links2{display:flex;gap:8px;flex-wrap:wrap;padding:0 20px 18px;margin-top:auto}
+.stage-tabs{position:absolute;right:12px;top:10px;display:flex;gap:6px;z-index:2}
+.stage-tabs button{min-height:34px;padding:0 12px;border-radius:17px;border:1px solid var(--glass-edge);background:var(--glass);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ink);font:500 13px "IBM Plex Sans",sans-serif;cursor:pointer;transition:transform .5s var(--spring)}
+.stage-tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.stage-tabs button:active{transform:scale(.9);transition:transform .1s}
+.pane[hidden]{display:none}
+@media(max-width:820px){.proj-sheet{grid-template-columns:minmax(0,1fr)}.proj-sheet .stage{border-right:0;border-bottom:1.5px solid var(--line);min-height:360px}}
+
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.cols>div{display:flex;flex-direction:column;gap:12px}.cols .ph{margin:0}
+.sq{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px;aspect-ratio:1/1;width:100%}
+.sq button{padding:0;border:1.5px solid var(--line);background:#111;cursor:zoom-in;overflow:hidden;transition:transform .55s var(--spring)}
+.sq button:active{transform:scale(.96);transition:transform .1s}
+.sq button img{width:100%;height:100%;object-fit:cover;display:block}
+.sq .wide{grid-column:span 2}
+.sqcap{font-size:15.5px;color:var(--mute);margin-top:8px}
+.honours{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hon{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;border:1.5px solid var(--line);padding:18px;background:var(--card);transition:transform .6s var(--spring),box-shadow .4s}
+.hon:hover{transform:translateY(-4px) rotate(-.3deg);box-shadow:0 18px 30px -22px rgba(20,30,60,.5)}
+.hon svg{width:84px;height:84px}
+.hon h3{font-size:24px;line-height:1.1}
+.hon p{margin:6px 0 0;font-size:16.5px;color:var(--mute)}
+@media(max-width:900px){.honours{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cols>div{gap:8px}.honours{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.hero,.grid2,.head{grid-template-columns:minmax(0,1fr)}.pubs li,.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(max-width:600px){.grid3{grid-template-columns:minmax(0,1fr)}nav b{display:none}.links{margin-left:0}.row{grid-template-columns:7.5em minmax(0,1fr) 4.2em}.view{padding:0}table{font-size:16.5px}th,td{padding:8px 6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar,.ph,.btn,.pill,.chips button,.links a{transition:none!important}.ph.pop,dialog[open] #lbImg{animation:none}.view .shine::after{display:none}}
+.bar{transition:width .9s ease-out}
+
+.themebtn{margin-left:10px;flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--glass-edge);background:var(--glass);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .5s var(--spring)}
+.themebtn:active{transform:scale(.88)}
+:root[data-theme=dark] .themebtn .moon{display:none}
+:root[data-theme=light] .themebtn .sun{display:none}
+/* rounded, softer photo cards */
+.ph{border-radius:16px;overflow:hidden;border:1px solid var(--hair)}
+.ph figcaption{border-top:1px solid var(--hair)}
+.ph figcaption i{display:none}
+.view img{border-radius:20px;border:1px solid var(--hair)}
+.view .shine{border-radius:20px}
+.proj-sheet{border-radius:20px;overflow:hidden}
+.strip figure button,.strip img,.thumbs button,.thumbs img,.sq figure,.sq img,.card img,.bento img{border-radius:12px}
+.sq figure{overflow:hidden}
+dialog img{border-radius:14px}
+.proj,.tblock,.hon,.box,.card{border-radius:18px;overflow:hidden}
+.tags span,.tags li{border-radius:999px}
+.sq button{border-radius:14px;border:1px solid var(--hair)}
+.sq button img{border-radius:0}
+.thumbs button,.strip figure button{border-radius:12px;overflow:hidden}
+
+/* justified photo rows */
+.bento{display:flex!important;flex-wrap:wrap;gap:14px;column-count:auto!important;width:100%;box-sizing:border-box;align-content:flex-start}
+.bento .ph{margin:0;flex:none;display:flex;flex-direction:column;box-sizing:border-box}
+.bento .ph button{flex:none}
+.bento .ph img{object-fit:cover;width:100%;height:100%}
+.bento .ph figcaption{flex:1}
+.cols .ph img{object-fit:cover}
+@media(max-width:600px){.bento{gap:8px}}
+
+/* rounded premium tables */
+.scroll{border:1px solid var(--hair);border-radius:18px;overflow:auto;background:var(--glass);backdrop-filter:blur(10px) saturate(1.3);-webkit-backdrop-filter:blur(10px) saturate(1.3);box-shadow:0 20px 40px -30px rgba(0,0,0,.6)}
+.scroll table{border-collapse:separate;border-spacing:0}
+.scroll th,.scroll td{border:0;border-bottom:1px solid var(--hair);padding:13px 16px}
+.scroll tr:last-child td{border-bottom:0}
+.scroll th{background:color-mix(in srgb,var(--cu) 14%,transparent);font-size:15.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.scroll tbody tr{transition:background .25s}
+.scroll tbody tr:hover{background:color-mix(in srgb,var(--cu) 7%,transparent)}
+/* publications */
+.pubs{border-top:0;display:grid;gap:12px}
+.pubs li.pub{display:block;padding:0;border:1px solid var(--hair);border-radius:18px;background:var(--glass);overflow:hidden;transition:border-color .3s,transform .5s var(--spring)}
+.pubs li.pub:hover{border-color:color-mix(in srgb,var(--cu) 55%,transparent);transform:translateY(-2px)}
+.pubs summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:11em minmax(0,1fr);gap:20px;padding:16px 20px}
+.pubs summary::-webkit-details-marker{display:none}
+.abs-btn{display:inline-flex;align-items:center;gap:6px;margin-left:10px;padding:2px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--cu) 50%,transparent);color:var(--cu);font-size:13.5px;font-weight:600;white-space:nowrap;vertical-align:1px}
+.abs-btn::after{content:"+";font-weight:700}
+details[open] .abs-btn::after{content:"–"}
+.abs{padding:0 20px 18px calc(11em + 40px);color:var(--ink);font-size:17.5px;line-height:1.65;animation:absIn .45s var(--spring)}
+.abs p{margin:0 0 8px}
+.abs-note{color:var(--mute);font-size:16.5px}
+@keyframes absIn{from{opacity:0;transform:translateY(-6px)}}
+@media(max-width:720px){.pubs summary{grid-template-columns:minmax(0,1fr);gap:4px}.abs{padding:0 18px 16px}}
+/* verified badge */
+a.verify{display:inline-flex;align-items:center;gap:6px;margin-left:6px;padding:2px 10px 2px 8px;border-radius:999px;background:color-mix(in srgb,#2e9b5f 16%,transparent);border:1px solid color-mix(in srgb,#2e9b5f 55%,transparent);color:#3fbf7a;font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+a.verify::before{content:"";width:12px;height:12px;border-radius:50%;background:#2e9b5f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M3 6.2l2 2 4-4.4' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
+a.verify:hover{background:color-mix(in srgb,#2e9b5f 26%,transparent)}
+/* studio stage polish */
+.proj-sheet .stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 95% at 50% 40%,transparent 58%,rgba(40,55,75,.10) 100%)}
+.proj-sheet .stage:has([data-tone=gate])::after{display:none}
+
+/* spine timeline */
+.spine{position:relative;margin:6px auto 8px;max-width:1080px}
+.spine::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%);background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--cu) 70%,transparent) 6%,color-mix(in srgb,var(--cu) 70%,transparent) 94%,transparent)}
+.sp-year{position:relative;display:flex;justify-content:center;margin:30px 0 14px;z-index:1}
+.sp-year:first-child{margin-top:0}
+.sp-year span{font:700 30px/1 'Barlow Condensed',sans-serif;letter-spacing:.02em;padding:8px 22px;border-radius:999px;background:var(--glass-hi,var(--glass));border:1px solid color-mix(in srgb,var(--cu) 55%,transparent);box-shadow:0 10px 30px -14px color-mix(in srgb,var(--cu) 60%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.sp-year span small{font:600 14px 'IBM Plex Sans',sans-serif;color:var(--mute);margin-left:8px;letter-spacing:.04em}
+.sp-items{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;row-gap:12px}
+.sp-it{position:relative;padding:12px 16px 12px 18px;border-radius:16px;background:var(--glass);border:1px solid var(--hair);font-size:18.5px;line-height:1.42;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .5s var(--spring),border-color .3s}
+.sp-it:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 60%,transparent)}
+@property --sh{syntax:"<number>";inherits:false;initial-value:0}
+.sp-year span{position:relative;display:inline-block;cursor:default;transition:transform .55s var(--spring),box-shadow .35s,--sh .3s;will-change:transform;background-image:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,calc(var(--sh)*1)),transparent 60%)}
+.sp-year span:hover{--sh:.55;transform:translateY(-3px) scale(1.06);box-shadow:0 16px 34px -14px color-mix(in srgb,var(--cu) 80%,transparent)}
+.sp-year span:active{transform:scale(.92);transition:transform .12s var(--press)}
+.sp-it{cursor:default;transition:transform .55s var(--spring),border-color .3s,box-shadow .35s,--sh .3s;will-change:transform;background-image:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,calc(var(--sh)*1)),transparent 65%)}
+.sp-it:hover{--sh:.16;transform:translateY(-4px) scale(1.015);box-shadow:0 14px 30px -18px color-mix(in srgb,var(--c) 70%,transparent)}
+.sp-it:active{transform:scale(.97);transition:transform .12s var(--press)}
+@media (prefers-reduced-motion:reduce){.sp-year span,.sp-it{transition:none}.sp-year span:hover,.sp-it:hover{transform:none}}
+.sp-it::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--c)}
+.sp-it small{display:block;color:var(--mute);font-size:15.5px;margin-top:3px}
+.sp-it::after{content:"";position:absolute;top:18px;width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg,#0d1117),0 0 12px var(--c)}
+.sp-it.L{grid-column:1;text-align:right;padding:12px 18px 12px 16px}
+.sp-it.L::before{left:auto;right:0}
+.sp-it.L::after{right:-39px}
+.sp-it.R{grid-column:2;margin-top:28px}
+.sp-it.R::after{left:-39px}
+
+@media(max-width:720px){.spine::before{left:10px}.sp-year{justify-content:flex-start}.sp-items{grid-template-columns:minmax(0,1fr);padding-left:30px}.sp-it.L,.sp-it.R{grid-column:1;text-align:left;padding:12px 16px 12px 18px;margin-top:0}.sp-it.L::before{left:0;right:auto}.sp-it.L::after,.sp-it.R::after{left:-26px;right:auto}}
+
+/* premium bars */
+.track{border-radius:12px;box-shadow:inset 0 1px 3px rgba(0,0,0,.28)}
+.mini .track{height:22px}
+.bar{border-radius:12px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 60%),var(--blue);box-shadow:0 0 0 1px rgba(255,255,255,.06) inset,0 4px 14px -6px color-mix(in srgb,var(--blue) 80%,transparent);transition:width 1.15s cubic-bezier(.2,1.15,.35,1),filter .25s}
+.bar.hot{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 60%),var(--red);box-shadow:0 0 0 1px rgba(255,255,255,.06) inset,0 4px 14px -6px color-mix(in srgb,var(--red) 80%,transparent)}
+.bands .bar.hot{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 60%),var(--cu)}
+.bar::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%);transform:translateX(-130%)}
+.bar.go::after{animation:sheen 1.3s ease-out forwards;animation-delay:calc(var(--d,0ms) + .85s)}
+@keyframes sheen{to{transform:translateX(130%)}}
+.zero,.limit{opacity:0;transform:scaleY(.2);transition:opacity .4s .9s,transform .5s .9s cubic-bezier(.2,1.4,.4,1);border-radius:2px}
+.row.on .zero,.row.on .limit{opacity:1;transform:none}
+.row .v{transition:color .25s}
+.row:hover .bar{filter:brightness(1.15) saturate(1.1)}
+.row:hover .v{color:var(--cu)}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}.bar.go::after{animation:none}.zero,.limit{opacity:1;transform:none;transition:none}}
+.cnc:not(.kou){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:center}
+@media (min-width:861px){#cncsq{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none;aspect-ratio:auto}#cncsq button{aspect-ratio:4/5}#cncsq .wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="ticks" aria-hidden="true"></div>
+<nav aria-label="Sections"><div class="wrap">
+<b>Rayan Khan</b>
+<div class="links"><span class="pill" aria-hidden="true"></span>
+<a href="#years">Four years</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Industry</a><a href="#cad">CAD</a><a href="#leadership">Leadership</a><a href="#life">Life</a><a href="#academics">Academics</a><a href="#honours">Honours</a><a href="#ielts">IELTS</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div><button type="button" class="themebtn" id="themeBtn" aria-label="Switch to light mode" title="Switch theme"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="moon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/><g class="sun" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></g></svg></button></div></nav>
+
+<header class="band"><div class="wrap">
+<div class="hero">
+<div>
+<h1>Rayan Khan</h1>
+<div class="role">Mechanical engineer working on <span class="rot" id="rot" aria-live="off">Composite Materials</span></div>
+<p class="lead">I graduated in Mechanical Engineering from CUET in July 2026, 10th in a class of 176. My research interests are composite materials, machine learning for materials and metallurgy. I have four papers at ICMIEE and IEOM 2026, covering metal composite testing, atomistic nanoindentation, lithium-ion battery simulation and machine learning for natural-fibre composites. I am looking for a funded MS or PhD starting Fall 2027.</p>
+<div class="btns">
+<a class="btn pri" href="mailto:rayankhan.cuet@gmail.com">Email me</a>
+<a class="btn cu" href="https://drive.google.com/file/d/1PoK9E98_eXwbX8vuoBqmaozEx67SYD2I/view?usp=sharing">Download CV</a>
+<a class="btn gl" href="https://www.linkedin.com/in/rayan-khan-b79513247/">LinkedIn</a>
+<a class="btn gl" href="https://scholar.google.com/citations?user=47mIacEAAAAJ&amp;hl=en">Google Scholar</a>
+<a class="btn gl" href="https://www.researchgate.net/profile/Rayan-Khan-7">ResearchGate</a>
+<a class="btn gl" href="https://orcid.org/0009-0001-8387-7777">ORCID</a>
+<a class="btn gl" href="https://grabcad.com/rayan.khan-4">GrabCAD</a>
+</div>
+<div class="addr">rayankhan.cuet@gmail.com · Chattogram, Bangladesh</div>
+</div>
+<div class="view">
+<span class="shine"><img src="img/p/hero.jpg" alt="Portrait of Rayan Khan at KUET during ICMIEE 2026" width="1125" height="1500"></span>
+</div>
+</div>
+<div class="tblock" aria-label="Key figures">
+<div><small>CGPA</small><strong>3.75 / 4.00</strong><span>B.Sc. Mechanical Engineering</span></div>
+<div><small>Merit position</small><strong>10th of 176</strong><span>Top 5.7% of the cohort</span></div>
+<div><small>Final two years</small><strong>3.94 / 4.00</strong><span>Two terms at 4.00</span></div>
+<div><small>IELTS Academic</small><strong>7.5</strong><span class="bands"><b>L&nbsp;8.5</b> · <b>R&nbsp;9.0</b> · <b>W&nbsp;6.5</b> · <b>S&nbsp;6.5</b></span></div>
+<div><small>Conference papers</small><strong>4 presented</strong><span>2 at ICMIEE, 2 at IEOM 2026</span></div>
+<div><small>CAD</small><strong>CSWP</strong><span>Certified SOLIDWORKS Professional</span></div>
+</div>
+</div></header>
+
+<section class="band sec" id="years"><div class="wrap">
+<div class="head"><h2>Four years on one sheet</h2><p>Research, industry, leadership and sport ran side by side through my B.Sc. at CUET, from my first term in March 2022 to graduation in July 2026. Each dot is one milestone, coloured by the part of my life it belongs to, so you can see how the strands overlapped from one year to the next.</p></div>
+<div class="years">
+<div class="yr"><h3>2022</h3><ul>
+<li class="k-a">Joined B.Sc. Mechanical Engineering at CUET<small>March 2022</small></li>
+</ul></div>
+<div class="yr"><h3>2023</h3><ul>
+<li class="k-l">Koushol, our student startup: space at Bangladesh’s first IT incubation centre<small>27 August</small></li>
+<li class="k-r">Poster at ICMERE 2023: Scotch yoke mechanism for a mechanical bird<small>November</small></li>
+<li class="k-a">Certified SOLIDWORKS Associate (CSWA)<small>December</small></li>
+</ul></div>
+<div class="yr"><h3>2024</h3><ul>
+<li class="k-i">Industrial visit, S. Alam Cold Rolled Steels<small>June</small></li>
+<li class="k-a">60-hour EDGE computer course<small>September – December</small></li>
+</ul></div>
+<div class="yr"><h3>2025</h3><ul>
+<li class="k-i">ASHRAE tour of Walton Hi-Tech Industries<small>July</small></li>
+<li class="k-l">General Secretary, Greater Barishal Association<small>From July</small></li>
+<li class="k-l">Four more executive roles: CAMS, ASHRAE, Bijoy 71, SCBA<small>From August</small></li>
+<li class="k-a">Chassis design in SolidWorks for Formula Student team Bijoy 71</li>
+<li class="k-l">Helped run AUTORUSH 2025, a national robo-race at ICMERE 2025</li>
+<li class="k-a">HVAC Design Session (10 PDH) and CSWP certification<small>December</small></li>
+<li class="k-i">Industrial training at Matarbari power plant begins<small>December</small></li>
+</ul></div>
+<div class="yr"><h3>2026</h3><ul>
+<li class="k-i">21 days at Matarbari completed<small>January</small></li>
+<li class="k-s">Led my hall at Annual Sports 2026</li>
+<li class="k-i">Freelance CAD for Outlier (Scale AI)<small>June – July</small></li>
+<li class="k-r">Thesis defended; graduated 10th of 176<small>July</small></li>
+<li class="k-r">Presented at ICMIEE 2026, KUET<small>December</small></li>
+<li class="k-r">Presented at IEOM 2026, Dhaka<small>December</small></li>
+</ul></div>
+</div>
+<div class="legend"><span class="k-r">Research</span><span class="k-i">Industry</span><span class="k-l">Leadership</span><span class="k-s">Sport</span><span class="k-a">Study and certificates</span></div>
+<div class="nums" aria-label="Undergraduate in numbers">
+<a class="num k-r" href="#publications"><strong><b data-n="4">4</b></strong><span>conference papers, 2 as first author</span><em>papers <i aria-hidden="true">→</i></em></a>
+<a class="num k-l" href="#leadership"><strong><b data-n="5">5</b></strong><span>executive committee roles in one session</span><em>roles <i aria-hidden="true">→</i></em></a>
+<a class="num k-i" href="#experience"><strong><b data-n="21">21</b></strong><span>days on site at a 1,200 MW power plant</span><em>training <i aria-hidden="true">→</i></em></a>
+<a class="num k-s" href="#life"><strong><b data-n="2">2</b></strong><span>hall football trophies</span><em>photos <i aria-hidden="true">→</i></em></a>
+<a class="num k-i" href="#experience"><strong><b data-n="3">3</b></strong><span>industrial sites: power, steel and electronics</span><em>sites <i aria-hidden="true">→</i></em></a>
+<a class="num k-cu" href="#honours"><strong><b data-n="10">10</b>th</strong><span>of 176 in the graduating class</span><em>honours <i aria-hidden="true">→</i></em></a>
+</div>
+</div></section>
+
+<section class="band sec" id="interests"><div class="wrap grid2">
+<div>
+<h2>Where my work is heading</h2>
+<p style="margin-top:16px">I came to research through the lab and the simulation bench: testing stir-cast aluminium composites, then building a coupled electrochemical–thermal model of an 18650 cell for my thesis. My current work asks how far data-driven models can be trusted when materials data comes from many different labs.</p>
+<p>Most of my work now is on composites and machine learning, with metallurgy and microstructure close behind. I use machine learning as a research tool for materials, not as an end in itself.</p><p>I am also working on a second machine-learning project, built on prediction and forecasting from data that changes over space and time. It is not yet published, so I will share the details once it is out.</p>
+</div>
+<div class="scroll">
+<table aria-label="Research interests">
+<thead><tr><th>Item</th><th>Interest</th><th>Where it appears</th></tr></thead>
+<tbody>
+<tr><td class="n">1</td><td>Composite materials</td><td>Al–Cu hybrid MMC; natural-fibre polymer composites</td></tr>
+<tr><td class="n">2</td><td>Machine learning for materials</td><td>Property prediction with grouped validation and SHAP</td></tr>
+<tr><td class="n">3</td><td>Metallurgy &amp; microstructure</td><td>Mechanical and corrosion testing; MD nanoindentation of Al–Cu FGM</td></tr>
+<tr><td class="n">4</td><td>Lithium-ion batteries</td><td>Thesis: rapid-charging thermal behaviour</td></tr>
+<tr><td class="n">5</td><td>Simulation (CFD, FEA)</td><td>ANSYS Fluent MSMD–NTGK model</td></tr>
+</tbody></table>
+</div>
+</div></section>
+
+<section class="band sec" id="research"><div class="wrap">
+<div class="head"><h2>Research projects</h2><p>Four projects from 2025 to 2026, under three CUET supervisors, giving four conference papers. They move from the lab bench to simulation and on to machine learning: stir-cast aluminium composites, a battery cell model, molecular dynamics of aluminium, and data-driven models for natural-fibre composites. Each card lists my role, the methods I used and the main result.</p></div>
+<div class="grid2">
+<article class="proj">
+<h3>Machine learning for natural-fibre reinforced polymer composites</h3>
+<div class="meta">2026 · First author, presented at IEOM 2026 · Supervisor: Dr. Md. Sanaul Rabbi, Professor, ME, CUET</div>
+<ul>
+<li>Compiled 243 composite formulations from 24 published studies (jute, kenaf, flax, hemp, sisal, coir and others in PP, epoxy, PE and PLA) and compared six regression models in scikit-learn for tensile and flexural strength and modulus.</li>
+<li>Showed that random train–test splits overstate accuracy: about 89% of the variance lies between studies, so I used study-grouped and leave-one-fibre/matrix validation with SHAP explanations.</li>
+</ul>
+<div class="mini">
+<h4>Tensile-strength R² depends on how you split the data</h4>
+<div class="row"><span>Random split</span><div class="track"><i class="zero" style="left:16.7%"></i><b class="bar" data-l="16.7" data-w="66.7"></b></div><span class="v">0.80</span></div>
+<div class="row"><span>Whole studies held out</span><div class="track"><i class="zero" style="left:16.7%"></i><b class="bar hot" data-l="7.5" data-w="9.2"></b></div><span class="v">−0.11</span></div>
+<div class="note">Scale −0.2 to 1.0; the black tick marks R² = 0.</div>
+</div>
+<div class="tags"><span>Python</span><span>scikit-learn</span><span>SHAP</span><span>Grouped CV</span></div>
+</article>
+
+<article class="proj">
+<h3>Undergraduate thesis: lithium-ion cell heating during rapid charging</h3>
+<div class="meta">2025 – 2026 · First author, presented at ICMIEE 2026 · Supervisor: Dr. Md. Arafat Rahman, Professor, ME, CUET</div>
+<ul>
+<li>Built a cell-level MSMD–NTGK electrochemical–thermal model of a Samsung INR18650-25R in ANSYS Fluent 2024 R1 and simulated 1C–4C charging under natural convection (h = 5.3 W/m²K).</li>
+<li>The radial temperature gradient grew about 16×. Charging at 2C or below keeps the cell under 60 °C; 3C–4C needs active cooling. Verified by mesh independence (within 0.17%) and an analytical conduction check.</li>
+</ul>
+<div class="mini">
+<h4>Core temperature at the end of charge</h4>
+<div class="row"><span>1C charge</span><div class="track"><i class="limit" style="left:47.4%"></i><b class="bar" data-l="0" data-w="7.3"></b></div><span class="v">305.1 K</span></div>
+<div class="row"><span>4C charge</span><div class="track"><i class="limit" style="left:47.4%"></i><b class="bar hot" data-l="0" data-w="96.1"></b></div><span class="v">367.3 K</span></div>
+<div class="note">Scale 300–370 K; the red tick is the 60 °C (333 K) safety limit.</div>
+</div>
+<div class="tags"><span>ANSYS Fluent</span><span>MSMD</span><span>NTGK</span><span>Mesh independence</span></div>
+</article>
+
+<article class="proj">
+<h3>Al–Cu hybrid metal matrix composites reinforced with SiC and fly ash</h3>
+<div class="meta">2025 – 2026 · Supervisor: Dr. Md. Mahbubul Alam, Professor, ME, CUET</div>
+<ul>
+<li>Carried out tensile, Rockwell hardness and acid-immersion corrosion tests on stir-cast Al–Cu composites at three SiC-to-fly-ash ratios, total loading fixed at 8 wt.%. I also sourced the SiC and fly ash.</li>
+</ul>
+<div class="mini" style="display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+<div class="big">224 MPa</div>
+<p style="margin:0;flex:1 1 200px">The balanced 4:4 ratio gave the highest tensile strength and the lowest corrosion rate, showing power-plant fly ash can partly replace SiC.</p>
+</div>
+<div class="tags"><span>Stir casting</span><span>Tensile</span><span>Rockwell hardness</span><span>Corrosion</span></div>
+</article>
+
+<article class="proj">
+<h3>Atomistic nanoindentation of Al–Cu functionally graded materials</h3>
+<div class="meta">2026 · Co-author of two papers (ICMIEE 2026, IEOM 2026) · Supervisor: Dr. Afnan Hasan, Assistant Professor, ME, CUET</div>
+<ul>
+<li>A molecular dynamics study linking load drops to dislocation events in an Al–Cu functionally graded material.</li>
+<li>A comparison of [001]-oriented pure Al with an Al–Cu functionally graded material using MEAM potentials.</li>
+<li>I contributed to the problem definition, interpretation of results and manuscript writing.</li>
+</ul>
+<div class="tags"><span>Molecular dynamics</span><span>MEAM</span><span>Nanoindentation</span><span>Dislocations</span></div>
+</article>
+</div>
+<div class="sub"><h3>From the bench to the stage</h3><p>The research did not stay on my laptop. These are the days I stood up and presented it: my undergraduate thesis defence at CUET, my 18650 battery paper at ICMIEE 2026 in Khulna, my steam turbine training report, and an earlier poster at ICMERE 2023. Select any photo to see it larger.</p></div>
+<div class="bento" data-set="research"></div>
+</div></section>
+
+<section class="band sec" id="publications"><div class="wrap">
+<div class="head"><h2>Publications and presentations</h2><p>All four conference papers were presented in December 2026, listed here with my name in bold. In our papers the first author is the corresponding author. Full texts are available on request while the proceedings are being published.</p></div>
+<ul class="pubs">
+<li class="pub"><details><summary><span class="st">Conference · presented<br>First author</span><div class="pb"><b>R. Khan</b>, A. Baset, M. A. Rahman. “CFD-Based Transient Thermal Analysis of a Cylindrical 18650 Lithium-Ion Battery During Rapid Charging.” <em>9th International Conference on Mechanical, Industrial and Energy Engineering (ICMIEE 2026)</em>, KUET, Khulna, Bangladesh, Dec 2026.<span class="abs-btn">Abstract</span></div></summary><div class="abs"><p>This study presents a computational fluid dynamics (CFD) investigation of the transient thermal behavior of a cylindrical 18650 lithium-ion battery (LIB) cell during rapid charging, carried out in ANSYS Fluent 2024 R1. A cell-level model was developed using the Multi-Scale Multi-Domain (MSMD) framework coupled with the Newman, Tiedemann, Gu and Kim (NTGK) empirical heat-generation sub-model, with polarization parameters fitted to the discharge curves of a Samsung INR18650-25R cell. Transient simulations were performed for four charging rates (1C–4C) with the cell charged from a fully discharged state and natural convective cooling (h = 5.3 W/m²K) applied to all exterior surfaces. The maximum core temperature increased from 305.1 K (32.0°C) at 1C to 367.3 K (94.2°C) at 4C, with the radial temperature gradient growing from 0.13 K to 2.05 K over the same range, considerably faster than the fourfold increase in charging current. A mesh-independence study (0.75 mm production mesh, within 0.17% of a 0.5 mm mesh) supports the numerical reliability of the model. The results indicate that charging at or below 2C keeps the cell within safe operating limits under the assumed cooling conditions, 3C approaches the safety threshold, and 4C requires active cooling to avoid accelerated degradation. These findings provide a quantitative basis for setting fast-charging thresholds and designing thermal-management systems for cylindrical Li-ion cells.</p><p class="abs-note">Paper ICMIEE26-240. Full text on request.</p></div></details></li>
+<li class="pub"><details><summary><span class="st">Conference · presented<br>First author</span><div class="pb"><b>R. Khan</b>, A. Baset, M. S. Rabbi. “Data-Driven Prediction of Mechanical Properties of Sustainable Natural Fiber-Reinforced Polymer Composites Using Machine Learning.” <em>9th Bangladesh International Conference on Industrial Engineering and Operations Management (IEOM 2026)</em>, Dhaka, Bangladesh, Dec 2026.<span class="abs-btn">Abstract</span></div></summary><div class="abs"><p class="abs-note">The abstract will appear here once the proceedings are published. Full text on request.</p></div></details></li>
+<li class="pub"><details><summary><span class="st">Conference · presented<br>Presented by A. Baset</span><div class="pb">A. Baset, <b>R. Khan</b>, A. Hasan. “Nanoindentation Response and Dislocation Evolution in an Al-Cu Functionally Graded Material: A Molecular Dynamics Study.” <em>ICMIEE 2026</em>, KUET, Khulna, Bangladesh, Dec 2026.<span class="abs-btn">Abstract</span></div></summary><div class="abs"><p class="abs-note">The abstract will appear here once the proceedings are published. Full text on request.</p></div></details></li>
+<li class="pub"><details><summary><span class="st">Conference · presented<br>Presented by A. Baset</span><div class="pb">A. Baset, <b>R. Khan</b>. “Atomistic Nanoindentation of [001]-Oriented Pure Al and Al-Cu Functionally Graded Material: A Comparative MEAM Study.” <em>IEOM 2026</em>, Dhaka, Bangladesh, Dec 2026.<span class="abs-btn">Abstract</span></div></summary><div class="abs"><p class="abs-note">The abstract will appear here once the proceedings are published. Full text on request.</p></div></details></li>
+<li class="pub"><details><summary><span class="st">Poster</span><div class="pb">Poster co-presenter. “Mimicking Nature: Scotch Yoke’s Role in Mechanical Bird Engineering.” <em>7th International Conference on Mechanical Engineering and Renewable Energy (ICMERE 2023)</em>, CUET, Nov 2023.<span class="abs-btn">Abstract</span></div></summary><div class="abs"><p class="abs-note">Poster presentation; no written abstract.</p></div></details></li>
+</ul>
+</div></section>
+
+<section class="band sec" id="experience"><div class="wrap">
+<div class="head"><h2>Industrial and professional experience</h2><p>From a 1,200 MW power plant to the CNC machine shop and paid CAD work for AI training. Each role showed me something a classroom could not: how a power plant runs shift by shift, how a part goes from a CAM toolpath to finished metal, and how to deliver CAD work to a client’s specification.</p></div>
+<ul class="tl">
+<li><time>Jun – Jul 2026</time><div><h3>Freelance CAD contributor, Outlier</h3><p>Built a custom SolidWorks model for a paid AI model-training project on Outlier, a Scale AI platform.</p></div></li>
+<li><time>Dec 2025 – Jan 2026</time><div><h3>Internship trainee, CPGCBL Matarbari 2×600 MW Ultra-Supercritical Power Plant</h3><p>21 full working days on site with the Operation Department, with no weekly off days. Saw the whole operating chain, from the coal jetty, conveyors and crushers to the boiler, steam turbine, pumps and water treatment, and took part in selected operational activities. Wrote the training report and presentation “Steam Turbine and Its Auxiliary Systems.”</p></div></li>
+<li><time>Jul 2025</time><div><h3>Industrial visit, Walton Hi-Tech Industries PLC, Gazipur</h3><p>A tour arranged by the ASHRAE CUET Student Branch: refrigeration and air-conditioning production, and PCB assembly for keyboards, mice and laptops.</p></div></li>
+<li><time>Jun 2024</time><div><h3>Industrial visit, S. Alam Cold Rolled Steels Ltd., Chattogram</h3><p>Cold rolling of raw steel coils into finished sheet, and the processing machinery around it.</p></div></li>
+</ul>
+<div class="sub"><h3>21 days inside Matarbari power plant</h3><p>Control room, boiler, coal jetty and the people who run them. For 21 days I followed the Operation Department across the plant, from the DCS screens and the boiler structure to the coal jetty and its ship unloaders.</p></div>
+<div class="bento" data-set="plant"></div>
+<div class="sub"><h3>Factory visits: Walton and S. Alam</h3><p>An ASHRAE tour of Walton Hi-Tech Industries in July 2025, and cold rolling at S. Alam Cold Rolled Steels in June 2024. Both visits showed production at a scale I had only read about: PCB inspection and assembly lines at Walton, and steel coils moving through the rolling mill at S. Alam.</p></div>
+<div class="bento" data-set="visits"></div>
+<div class="cnc"><div><h3>Designed it, then machined it</h3><p style="margin-top:10px">In the CUET machine shop I designed this part myself in Mastercam, with guidance from the workshop technician, and cut it on a CNC machine.</p><p>The job covered turning, tapering, threading and milling the hexagon head, then smoothing the top edges of the hexagon. It was my first part taken all the way from a CAM file to a finished piece in my hand.</p><div class="tags"><span>Mastercam</span><span>Turning</span><span>Tapering</span><span>Threading</span><span>Hexagon milling</span></div></div><div><div class="sq" id="cncsq"><button type="button" data-src="img/p/cnc2.jpg" data-cap="Fresh off the CNC machine"><img src="img/p/cnc2.jpg" alt="The machined part held in hand" loading="lazy"></button><button type="button" data-src="img/p/cnc3.jpg" data-cap="Hexagon head with its top edges smoothed"><img src="img/p/cnc3.jpg" alt="Hexagon head of the machined part" loading="lazy"></button><button type="button" class="wide" data-src="img/p/cnc1.jpg" data-cap="The finished part: turned, tapered, threaded, with a milled hexagon head"><img src="img/p/cnc1.jpg" alt="The finished machined part" loading="lazy"></button></div><div class="sqcap">The finished part: turned, tapered, threaded, with a milled hexagon head. Select a photo to enlarge it.</div></div></div>
+</div></section>
+
+<section class="band sec" id="cad"><div class="wrap">
+<div class="head"><h2>CAD and design</h2><p>Four CAD projects, from a group course assembly to models I built on my own. Each one is shown as a live 3D model made from the original CAD files: drag to rotate, use the slider to take it apart, or switch to the film tab for a guided exploded view.</p></div>
+
+<article class="proj-sheet">
+<div class="stage">
+<div class="stage-tabs" role="group" aria-label="Servo motor views"><button type="button" data-pane="sv3d" aria-pressed="true">3D model</button><button type="button" data-pane="svvid" aria-pressed="false">Exploded film</button></div>
+<div class="pane" id="sv3d"><div class="viewer" data-model="servo" data-explode="axis" data-tone="motor"><div class="vload">Loading 3D model…</div></div><div class="vhint">Drag to rotate · scroll or pinch to zoom</div>
+<div class="vctl glass"><label for="exDc">Explode</label><input type="range" id="exDc" min="0" max="100" value="0"><button type="button" class="vauto" aria-pressed="true">Spin</button><button type="button" class="vreset">Reset</button></div></div>
+<div class="pane" id="svvid" hidden><video src="cad/servo.mp4" poster="img/cad/servo-poster.jpg" muted loop playsinline controls preload="none"></video></div>
+</div>
+<div class="tb">
+<div class="tbh"><h3>Micro servo motor</h3><p>A 9 g micro servo modelled part by part for our group’s CAD course project. I designed almost every part (housing, gear train, output shaft, PCB and the DC motor inside; take the whole servo apart on the left) and prepared the drawings; a teammate put the final assembly together.</p></div>
+<dl><dt>Project</dt><dd>Group 04, CAD course (Level 2 Term 1), CUET</dd><dt>My part</dt><dd>Part modelling of nearly all components, drawings</dd><dt>Date</dt><dd>May 2023</dd><dt>Software</dt><dd>SOLIDWORKS (part and assembly)</dd><dt>Output</dt><dd>Exploded view, bill of materials, orthographic drawings, motion study</dd></dl>
+<div class="thumbs" data-set="servo"></div>
+<div class="links2"><a class="btn gl" href="https://grabcad.com/library/servo-motor-8">View on GrabCAD</a></div>
+</div>
+</article>
+
+<article class="proj-sheet">
+<div class="stage">
+<div class="stage-tabs" role="group" aria-label="Wankel engine views"><button type="button" data-pane="wk3d" aria-pressed="true">3D model</button><button type="button" data-pane="wkvid" aria-pressed="false">Exploded film</button></div>
+<div class="pane" id="wk3d"><div class="viewer" data-model="wankel" data-explode="axis" data-tone="motor"><div class="vload">Loading 3D model…</div></div><div class="vhint">Drag to rotate · the rotors turn as they would in the engine</div>
+<div class="vctl glass"><label for="exWk">Explode</label><input type="range" id="exWk" min="0" max="100" value="0"><button type="button" class="vauto" aria-pressed="true">Spin</button><button type="button" class="vreset">Reset</button></div></div>
+<div class="pane" id="wkvid" hidden><video src="cad/wankel.mp4" poster="img/cad/wankel-poster.jpg" muted loop playsinline controls preload="none"></video></div>
+</div>
+<div class="tb">
+<div class="tbh"><h3>Wankel rotary engine</h3><p>A twin-rotor Wankel engine modelled part by part and assembled in SOLIDWORKS: rotor housings, end plates, eccentric shaft and spark plugs.</p></div>
+<dl><dt>Type</dt><dd>Personal project</dd><dt>Date</dt><dd>June 2024</dd><dt>Software</dt><dd>SOLIDWORKS (part and assembly)</dd><dt>Output</dt><dd>Full assembly, motion study and render; the 3D view and film here are built from that assembly</dd></dl>
+<div class="thumbs" data-set="wankel"></div>
+<div class="links2"><a class="btn gl" href="https://grabcad.com/library/wankel-engine-52">View on GrabCAD</a></div>
+</div>
+</article>
+<article class="proj-sheet">
+<div class="stage">
+<div class="stage-tabs" role="group" aria-label="Battery module views"><button type="button" data-pane="bt3d" aria-pressed="true">3D model</button><button type="button" data-pane="btvid" aria-pressed="false">Exploded film</button></div>
+<div class="pane" id="bt3d"><div class="viewer" data-model="battery" data-explode="axis" data-tone="motor"><div class="vload">Loading 3D model…</div></div><div class="vhint">Drag to rotate · slide to lift the cells off the cold plate</div>
+<div class="vctl glass"><label for="exBt">Explode</label><input type="range" id="exBt" min="0" max="100" value="0"><button type="button" class="vauto" aria-pressed="true">Spin</button><button type="button" class="vreset">Reset</button></div></div>
+<div class="pane" id="btvid" hidden><video src="cad/battery.mp4" poster="img/cad/battery-poster.jpg" muted loop playsinline controls preload="none"></video></div>
+</div>
+<div class="tb">
+<div class="tbh"><h3>Liquid-cooled 18650 battery module</h3><p>A 4S2P pack of eight 18650 cells in moulded holders, joined in series and parallel by nickel strips, with a balancing BMS board on the side. Underneath, a thermal pad sits on an aluminium cold plate with a serpentine coolant channel: the kind of active cooling my thesis showed a cylindrical cell needs above 3C charging.</p></div>
+<dl><dt>Type</dt><dd>Personal project</dd><dt>Date</dt><dd>December 2026</dd><dt>Layout</dt><dd>4S2P, eight 18650 cells at 20 mm pitch (14.4 V nominal)</dd><dt>Cooling</dt><dd>Aluminium cold plate with serpentine channel, thermal interface pad, two inlet/outlet fittings</dd><dt>Files</dt><dd>STEP assembly and part files</dd></dl>
+<div class="thumbs" data-set="battery"></div>
+<div class="links2"><a class="btn gl" href="https://grabcad.com/library/18650-li-ion-battery-module-4s2p-with-liquid-cold-plate-1">View on GrabCAD</a></div>
+</div>
+</article>
+
+<article class="proj-sheet">
+<div class="stage">
+<div class="stage-tabs" role="group" aria-label="CUET gate views"><button type="button" data-pane="gt3d" aria-pressed="true">3D model</button><button type="button" data-pane="gtvid" aria-pressed="false">Exploded film</button></div>
+<div class="pane" id="gt3d"><div class="viewer" data-model="gate" data-explode="radial" data-tone="gate"><div class="vload">Loading 3D model…</div></div><div class="vhint">Drag to rotate · scroll or pinch to zoom</div>
+<div class="vctl glass"><label for="exGt">Separate</label><input type="range" id="exGt" min="0" max="100" value="0"><button type="button" class="vauto" aria-pressed="true">Spin</button><button type="button" class="vreset">Reset</button></div></div>
+<div class="pane" id="gtvid" hidden><video src="cad/gate.mp4" poster="img/cad/gate-turn.jpg" muted loop playsinline controls preload="none"></video></div>
+</div>
+<div class="tb">
+<div class="tbh"><h3>The CUET main gate</h3><p>My university’s landmark gate rebuilt in 3D from photographs, using SOLIDWORKS weldments. After I shared it with the CUET CAD Society it reached a wide audience on campus, and a senior suggested 3D-printing it as a gift for the Vice-Chancellor.</p></div>
+<dl><dt>Type</dt><dd>Personal project</dd><dt>Date</dt><dd>May 2023</dd><dt>Software</dt><dd>SOLIDWORKS weldments</dd><dt>Model</dt><dd>13 weldment bodies, about 400 × 250 × 100 mm</dd><dt>On this page</dt><dd>Brick, glass and concrete finishes added to show the real gate’s materials</dd></dl>
+<div class="thumbs" data-set="gate"></div>
+<div class="links2"><a class="btn gl" href="https://grabcad.com/library/gate-of-chittagong-university-of-engineering-and-technology-1">View on GrabCAD</a></div>
+</div>
+</article>
+</div></section>
+
+<section class="band sec" id="leadership"><div class="wrap">
+<div class="head"><h2>Leadership on campus</h2><p>Five executive roles in the 2025–26 session, each recognised with a certificate, a startup programme, hall volunteering, and farewell crests from my department and my hall. Most of it was organising: events, budgets, logistics and people. It taught me to plan, to share the work and to see things through.</p></div>
+<div class="scroll" style="margin-bottom:30px">
+<table aria-label="Leadership roles">
+<thead><tr><th>Role</th><th>Organisation</th><th>Term</th><th>What I did</th></tr></thead>
+<tbody>
+<tr><td>General Secretary</td><td>Greater Barishal Association, CUET</td><td>Jul 2025 – Jul 2026</td><td>Organised the Regional Cricket League and one of the association’s biggest admission programmes, giving shelter, refreshments and support to students and their guardians</td></tr>
+<tr><td>Joint Treasurer</td><td>CUET Automotive and Mobility Society (CAMS)</td><td>Aug 2025 – Aug 2026</td><td>Helped plan and run AUTORUSH 2025, a national robo-racing event held at ICMERE 2025</td></tr>
+<tr><td>Design &amp; Aerodynamics Associate</td><td>Project Bijoy 71, Formula Student team</td><td>Aug 2025 – Aug 2026</td><td>Helped design the race car’s chassis in SolidWorks, as part of the design and aerodynamics sub-team for the 2025–26 season</td></tr>
+<tr><td>Office Secretary</td><td>ASHRAE CUET Student Branch</td><td>Aug 2025 – Aug 2026</td><td>Executive Committee member for the 2025–26 session; attended the branch’s 10-hour HVAC Design Session</td></tr>
+<tr><td>Logistics Lead</td><td>Supply Chain &amp; Business Alliance, CUET</td><td>Aug 2025 – Aug 2026</td><td>Led logistics for the chapter’s events in the 2025–26 session</td></tr>
+</tbody></table>
+</div>
+<div class="cnc kou" style="margin:0 0 36px"><div><div class="ksh"><img src="img/koushol-logo.jpg" alt="Koushol logo" width="66" height="60"><div><h3>Koushol <span lang="bn">(কৌশল)</span></h3><p class="meta" style="margin-top:4px">Student to Startup Ventures · ICT Division · Bangladesh Hi-Tech Park Authority · Smart Bangladesh Launchpad · August 2023</p></div></div><p style="margin-top:12px">Koushol, Bangla for “skill” or “technique”, was the name of our student startup. The idea was an engineering service that uses AI and automation to connect people who have everyday technical problems with the right experts, and to build a road between industry and the university, as our cover picture shows.</p><p>On 27 August 2023 our team was allotted space at Bangladesh’s first IT incubation centre under the Student to Startup Ventures programme. With it came free mentorship, startup courses and sessions with funding providers.</p><p>We did not pitch for funding in the end, because it clashed with our term exams, but the programme taught me how a business idea is tested.</p></div><div class="bento stack" data-set="startup"></div></div>
+<div class="sub" style="margin-top:0"><h3>Behind the roles</h3><p>Speeches, AGMs, sessions, competitions and the hall’s biggest feast.</p></div>
+<div class="bento" data-set="lead"></div>
+<div class="sub"><h3>Certificates of appreciation</h3><p>Certificates and crests from the organisations I served, each given at the end of a term or an event. Select one to enlarge it.</p></div>
+<div class="ctl"><button type="button" id="prev" aria-label="Previous certificate">‹</button><button type="button" id="next" aria-label="Next certificate">›</button></div>
+<div class="strip" id="strip"></div>
+</div></section>
+
+<section class="band sec" id="life"><div class="wrap">
+<div class="head"><h2>Life beyond the lab</h2><p>I love travelling, and I play for my hall whenever I can. Here is the rest of my undergrad: hall sport, kites on the roof, photography, and the coast and islands of Bangladesh. These are the things that kept me balanced through four busy years. Use the filters to browse by topic.</p></div>
+<div class="chips" role="group" aria-label="Filter photos" id="chips"></div>
+<div class="bento" data-set="life"></div>
+</div></section>
+
+<section class="band sec" id="academics"><div class="wrap">
+<div class="head"><h2>Grades climbed to 3.94 over the final two years</h2><p>Term GPA across eight terms of the B.Sc., from the official CUET transcript. Overall CGPA 3.75 / 4.00. My grades rose steadily into the final two years, with two perfect 4.00 terms, as the coursework moved into design, thermal and materials subjects.</p></div>
+<div class="grid2">
+<div class="fig" id="gpa" role="img" aria-label="Term GPA: 3.52, 3.41, 3.52, 3.81, 4.00, 3.96, 4.00, 3.82"><svg id="gpaSvg"></svg></div>
+<div>
+<dl>
+<dt>Degree</dt><dd>B.Sc. in Mechanical Engineering, Chittagong University of Engineering &amp; Technology (CUET)</dd>
+<dt>Period</dt><dd>March 2022 – July 2026 (completed 9 July 2026)</dd>
+<dt>Credits</dt><dd>161.5 of 161.5 earned</dd>
+<dt>Merit</dt><dd>10th of 176 students</dd>
+<dt>Scholarships</dt><dd>CUET Technical Scholarship in 7 semesters; Government Merit Scholarship for HSC results, 2020</dd>
+<dt>HSC</dt><dd>Govt. Syed Hatem Ali College, Barishal, 2018–2020: GPA 5.00 / 5.00, Government Merit Scholarship</dd>
+<dt>SSC</dt><dd>Barishal Zilla School, 2010–2018: GPA 5.00 / 5.00</dd>
+<dt>Relevant courses</dt><dd><ul class="crs"><li><b>Heat transfer and HVAC</b>Conduction and Radiation (A+), Convection and Mass Transfer (A), Refrigeration and Air-conditioning (A+), Applied Thermodynamics (A+), Power Plant Engineering (A+)</li><li><b>Fluids</b>Fluid Mechanics I and II (A+), Aerodynamics (A+)</li><li><b>Materials</b>Engineering Metallurgy (A+), Chemistry of Corrosion, Environment and Materials (B+), Mechanics of Solids (B+)</li><li><b>Design</b>Machine Design I and II (A+), Mechanics of Machinery and Vibration (A+), Mechatronics (A+), CAD and Design Software (A+)</li><li><b>Data and computing</b>Numerical Methods in Engineering with MATLAB (A+), Measurement and Statistical Quality Control (A+), Statistical Analysis (B+)</li></ul></dd>
+</dl>
+</div>
+</div>
+</div></section>
+
+<section class="band sec" id="honours"><div class="wrap">
+<div class="head"><h2>Honours and awards</h2><p>Scholarships and standings earned through school and university, with the certificates I hold. Each item can be backed by an official document on request.</p></div>
+<div class="honours">
+<div class="hon"><svg viewBox="0 0 84 84" aria-hidden="true"><g fill="none" stroke="var(--cu)" stroke-width="1.6"><circle cx="42" cy="42" r="38"/><circle cx="42" cy="42" r="31" stroke-dasharray="2 3"/></g><text x="42" y="44" text-anchor="middle" style="font:700 20px 'Barlow Condensed',sans-serif;fill:var(--ink)">10th</text><text x="42" y="60" text-anchor="middle" style="font:600 9px 'IBM Plex Sans',sans-serif;fill:var(--mute);letter-spacing:.04em">OF 176</text></svg><div><h3>Merit position 10 of 176</h3><p>B.Sc. Mechanical Engineering, CUET, 2026: top 5.7% of the graduating class.</p></div></div>
+<div class="hon"><svg viewBox="0 0 84 84" aria-hidden="true"><g fill="none" stroke="var(--cu)" stroke-width="1.6"><circle cx="42" cy="42" r="38"/><circle cx="42" cy="42" r="31" stroke-dasharray="2 3"/></g><text x="42" y="44" text-anchor="middle" style="font:700 20px 'Barlow Condensed',sans-serif;fill:var(--ink)">×7</text><text x="42" y="60" text-anchor="middle" style="font:600 9px 'IBM Plex Sans',sans-serif;fill:var(--mute);letter-spacing:.04em">SEMESTERS</text></svg><div><h3>CUET Technical Scholarship</h3><p>Awarded in seven semesters for academic performance.</p></div></div>
+<div class="hon"><svg viewBox="0 0 84 84" aria-hidden="true"><g fill="none" stroke="var(--cu)" stroke-width="1.6"><circle cx="42" cy="42" r="38"/><circle cx="42" cy="42" r="31" stroke-dasharray="2 3"/></g><text x="42" y="44" text-anchor="middle" style="font:700 20px 'Barlow Condensed',sans-serif;fill:var(--ink)">2020</text><text x="42" y="60" text-anchor="middle" style="font:600 9px 'IBM Plex Sans',sans-serif;fill:var(--mute);letter-spacing:.04em">HSC</text></svg><div><h3>Government Merit Scholarship</h3><p>Awarded by the Government of Bangladesh for my HSC results.</p></div></div>
+<div class="hon"><svg viewBox="0 0 84 84" aria-hidden="true"><g fill="none" stroke="var(--cu)" stroke-width="1.6"><circle cx="42" cy="42" r="38"/><circle cx="42" cy="42" r="31" stroke-dasharray="2 3"/></g><text x="42" y="44" text-anchor="middle" style="font:700 20px 'Barlow Condensed',sans-serif;fill:var(--ink)">4.00</text><text x="42" y="60" text-anchor="middle" style="font:600 9px 'IBM Plex Sans',sans-serif;fill:var(--mute);letter-spacing:.04em">TWICE</text></svg><div><h3>Perfect term GPA, twice</h3><p>4.00 in terms 5 and 7, and 3.94 across the final two years.</p></div></div>
+<div class="hon"><svg viewBox="0 0 84 84" aria-hidden="true"><g fill="none" stroke="var(--cu)" stroke-width="1.6"><circle cx="42" cy="42" r="38"/><circle cx="42" cy="42" r="31" stroke-dasharray="2 3"/></g><text x="42" y="44" text-anchor="middle" style="font:700 20px 'Barlow Condensed',sans-serif;fill:var(--ink)">CSWP</text><text x="42" y="60" text-anchor="middle" style="font:600 9px 'IBM Plex Sans',sans-serif;fill:var(--mute);letter-spacing:.04em">2025</text></svg><div><h3>Certified SOLIDWORKS Professional</h3><p>Dassault Systèmes, December 2025, after CSWA in 2023.</p></div></div>
+<div class="hon"><svg viewBox="0 0 84 84" aria-hidden="true"><g fill="none" stroke="var(--cu)" stroke-width="1.6"><circle cx="42" cy="42" r="38"/><circle cx="42" cy="42" r="31" stroke-dasharray="2 3"/></g><text x="42" y="44" text-anchor="middle" style="font:700 20px 'Barlow Condensed',sans-serif;fill:var(--ink)">4</text><text x="42" y="60" text-anchor="middle" style="font:600 9px 'IBM Plex Sans',sans-serif;fill:var(--mute);letter-spacing:.04em">PAPERS</text></svg><div><h3>Four conference papers</h3><p>Two as first author, all presented at ICMIEE and IEOM 2026.</p></div></div>
+</div>
+</div></section>
+
+<section class="band sec" id="ielts"><div class="wrap grid2">
+<div><h2>English: IELTS Academic 7.5</h2><p style="margin-top:16px">Taken in November 2026, with a full 9.0 in reading and 8.5 in listening.</p><p class="note">Overall band 7.5 of 9 (CEFR C1).</p></div>
+<div class="bands" aria-label="IELTS band scores">
+<div class="row band9"><span>Listening</span><div class="track"><b class="bar" data-l="0" data-w="94.4"></b></div><span class="v">8.5</span></div>
+<div class="row band9"><span>Reading</span><div class="track"><b class="bar" data-l="0" data-w="100"></b></div><span class="v">9.0</span></div>
+<div class="row band9"><span>Writing</span><div class="track"><b class="bar" data-l="0" data-w="72.2"></b></div><span class="v">6.5</span></div>
+<div class="row band9"><span>Speaking</span><div class="track"><b class="bar" data-l="0" data-w="72.2"></b></div><span class="v">6.5</span></div>
+<div class="row band9 tot"><span>Overall</span><div class="track"><b class="bar hot" data-l="0" data-w="83.3"></b></div><span class="v">7.5</span></div>
+<div class="note">Scale 0 to 9.</div>
+</div>
+</div></section>
+
+<section class="band sec" id="skills"><div class="wrap">
+<div class="head"><h2>Skills and certifications</h2><p>The tools I use most, grouped by what I use them for. Both SOLIDWORKS certificates can be checked online with the IDs below.</p></div>
+<div class="grid3">
+<div class="box"><h3>Simulation &amp; testing</h3><ul><li>ANSYS Fluent: CFD and the battery MSMD module</li><li>Finite element analysis</li><li>Materials testing: tensile, hardness, corrosion</li><li>Scientific writing</li></ul></div>
+<div class="box"><h3>CAD &amp; design</h3><ul><li>SOLIDWORKS: CSWP, Dec 2025 <a class="verify" href="https://cv.virtualtester.com/qr/?b=SLDWRKS&amp;i=C-7QBJE863CZ" target="_blank" rel="noopener">Verified · C-7QBJE863CZ</a></li><li>SOLIDWORKS: CSWA, Dec 2023 <a class="verify" href="https://cv.virtualtester.com/qr/?b=SLDWRKS&amp;i=C-BQT6XLDYZS" target="_blank" rel="noopener">Verified · C-BQT6XLDYZS</a></li><li>AutoCAD; models on <a href="https://grabcad.com/rayan.khan-4">GrabCAD</a></li></ul></div>
+<div class="box"><h3>Programming &amp; data</h3><ul><li>Python: NumPy, pandas, Matplotlib, scikit-learn</li><li>Machine learning for materials data</li><li>MATLAB, C, Fortran</li></ul></div>
+<div class="box"><h3>Courses</h3><ul><li><b>HVAC Design Session, Part 1</b>, ASHRAE CUET Student Branch, Dec 2025, 10 PDH: cooling load calculation, BNBC codes, HVAC fundamentals</li><li><b>Computer Fundamentals &amp; Office Applications</b>, EDGE Project, ICT Division, 2024, 60 hours (<a href="https://training.edge.gov.bd/certificate-validation?certificate_no=EDGE-DSTS-104-1692-00024">verify</a>)</li></ul></div>
+<div class="box"><h3>Languages</h3><ul><li>Bengali: native</li><li>English: full professional (IELTS Academic 7.5)</li><li>German: elementary</li></ul></div>
+<div class="box"><h3>Hands-on manufacturing</h3><ul><li>CNC turning, tapering, threading and hexagon milling</li><li>CAM programming in Mastercam</li><li>Tensile, Rockwell hardness and corrosion testing</li></ul></div>
+</div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap grid2">
+<div>
+<h2>Looking for a funded MS or PhD for Fall 2027</h2>
+<p style="margin-top:16px">If your group works on composites, materials behaviour, lithium-ion batteries or machine learning for materials, I would be glad to hear from you. My CV is one click away above, my transcript is available on request, and references come from three professors in the Department of Mechanical Engineering, CUET.</p>
+<div class="btns" style="margin-top:20px"><a class="btn pri" href="mailto:rayankhan.cuet@gmail.com">Email me</a><a class="btn cu" href="https://drive.google.com/file/d/1PoK9E98_eXwbX8vuoBqmaozEx67SYD2I/view?usp=sharing">Download CV</a><a class="btn gl" href="https://www.linkedin.com/in/rayan-khan-b79513247/">LinkedIn</a></div>
+</div>
+<dl>
+<dt>Email</dt><dd><a href="mailto:rayankhan.cuet@gmail.com">rayankhan.cuet@gmail.com</a></dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/rayan-khan-b79513247/">linkedin.com/in/rayan-khan-b79513247</a></dd>
+<dt>Scholar</dt><dd><a href="https://scholar.google.com/citations?user=47mIacEAAAAJ&amp;hl=en">Google Scholar profile</a></dd>
+<dt>ResearchGate</dt><dd><a href="https://www.researchgate.net/profile/Rayan-Khan-7">researchgate.net/profile/Rayan-Khan-7</a></dd>
+<dt>ORCID</dt><dd><a href="https://orcid.org/0009-0001-8387-7777">0009-0001-8387-7777</a></dd>
+<dt>GrabCAD</dt><dd><a href="https://grabcad.com/rayan.khan-4">grabcad.com/rayan.khan-4</a></dd>
+<dt>Location</dt><dd>CUET-4349, Chattogram, Bangladesh (UTC+6)</dd>
+</dl>
+</div></section>
+<footer><span>© 2026 Rayan Khan</span><span>Sheet 1 of 1 · Rev. G · Dec 2026</span></footer>
+</div>
+
+<dialog id="lb" aria-label="Enlarged image"><button type="button" id="lbClose" aria-label="Close">×</button><button type="button" class="nav" id="lbPrev" aria-label="Previous photo">‹</button><button type="button" class="nav" id="lbNext" aria-label="Next photo">›</button><img id="lbImg" alt=""><p id="lbCap"></p></dialog>
+
+<script>
+{
+const certs=[
+["c-icmiee.jpg","ICMIEE 2026 presenter","Paper ICMIEE26-240 · KUET · Dec 2026"],
+["c-gba.jpg","General Secretary","Greater Barishal Association, CUET · 2025–26"],
+["c-gba-crest.jpg","Token of appreciation","Greater Barishal Association, CUET · 2025–26"],
+["c-ashrae-ec.jpg","Office Secretary","ASHRAE CUET Student Branch · 2025–26"],
+["c-cams.jpg","Joint Treasurer","CUET Automotive and Mobility Society · 2025–26"],
+["c-bijoy.jpg","Design & Aerodynamics Associate","Project Bijoy 71 · 2025–26"],
+["c-scba.jpg","Logistics Lead","Supply Chain & Business Alliance, CUET · 2025–26"],
+["c-ashrae-hvac.jpg","HVAC Design Session, Part 1","ASHRAE CUET Student Branch · Dec 2025"]];
+
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const P={
+research:[
+["icm-talk","Presenting my 18650 battery paper at ICMIEE 2026","",0,0],
+["icm-cert","Receiving my presenter certificate from the session chairs, ICMIEE 2026","",0,1],
+["../c-icmiee.jpg","ICMIEE 2026 certificate for paper ICMIEE26-240","",0,1],
+["th-title","Undergraduate thesis defence at CUET","",0,2],
+["th-door","Thesis day at the Department of Mechanical Engineering","",0,2],
+["it-talk","Presenting my steam turbine training report at CUET","",0,1],
+["icm-group","With my industrial training mates after our training presentations","",0,1],
+["../poster.jpg","Poster on a Scotch yoke mechanical bird, ICMERE 2023","",0,0]],
+plant:[
+["mb-gate","Matarbari 2×600 MW Ultra-Supercritical Coal-Fired Power Plant","w"],
+["mb-dcs","Running the DCS and HMI screens in the control room","b"],
+["mb-stack","High on the boiler structure, beside the stack","t"],
+["mb-jetty","The coal jetty and ship unloaders",""],
+["mb-ihi","With fellow trainees at the IHI boiler",""],
+["mb-hall","Inside the turbine building",""],
+["mb-cert","Receiving my training certificate from the plant authority","w"]],
+visits:[
+["wl-banner","ASHRAE CUET Student Branch industrial visit to Walton Hi-Tech Industries, 24 July 2025","w"],
+["wl-pcb","In Walton's PCB inspection section",""],
+["wl-group","The whole group at Walton","w"],
+["sa-coils","Among the steel coils at S. Alam Cold Rolled Steels Limited, June 2024",""]],
+
+startup:[["koushol-cover","Koushol’s cover picture: the road from industry to the university",""],["startup","Receiving our space-allocation letter from the Secretary of the ICT Division, Student to Startup Ventures; 27 August 2023; second from left is the then CUET Vice-Chancellor",""]],
+lead:[
+["ld-speech","Speaking at the Greater Barishal Association forum","b"],
+["ld-gba","Receiving a crest from the Greater Barishal Association",""],
+["ld-hvac","HVAC session led by the ASHRAE Bangladesh Chapter chair",""],
+["ld-agm","Annual general meeting with my club's executive committee","w"],
+["ld-aud","A full hall at one of our club sessions",""],
+["ld-crests","Handing crests to competition participants","w"],
+["ld-menu","The hall’s biggest annual feast, for 600+ residents: I helped buy, arrange, serve and supervise","t"],
+["ld-dept","Farewell crest from the Department of Mechanical Engineering","w"],
+["ld-hall","Farewell crest from Shaheed Abu Sayeed Hall",""]],
+life:[
+["sp-trophy2","Inter-hall football champions: my hall’s first title","","sport"],
+["sp-trophy","Back-to-back: the second title, with both trophies","t","sport"],
+["sp-lead","Leading Shaheed Abu Sayeed Hall at Annual Sports 2026","b","sport"],
+["sp-team","Barishal Burners, our Regional Cricket League team","w","sport"],
+["sp-group","The whole hall on the court","","sport"],
+["ex-1","At a campus photo exhibition; photography was my hobby for years","w","campus"],
+["kite1","Kite flying, my newest hobby","b","hobby"],
+["tr-cox","Sunset on the beach at Cox's Bazar","b","travel"],
+["tr-bench","On Himchori hill, above the sea at Cox's Bazar","w","travel"],
+["tr-stm","St Martin's Island on our batch rag tour","t","travel"],
+["bbq1","Helping with the fish barbecue on the rag tour","w","travel"],
+["tr-ship","On the ship, out at sea","t","travel"],
+["tr-bridge","Moheshkhali, the only hilly island in Bangladesh","","travel"]]};
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+{const tb=document.getElementById("themeBtn");if(tb){const lab=()=>tb.setAttribute("aria-label",document.documentElement.dataset.theme==="dark"?"Switch to light mode":"Switch to dark mode");lab();tb.addEventListener("click",()=>{const n=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=n;try{localStorage.setItem("rk-theme",n)}catch(e){}lab()})}}
+const src=f=>f.startsWith("../")?"img/"+f.slice(3):"img/p/"+f+".jpg";
+const fig=([f,c,sz,cat])=>`<figure class="ph ${sz}"${cat?` data-cat="${cat}"`:""}><button type="button" data-src="${src(f)}" data-cap="${esc(c)}"><img src="${src(f)}" alt="${esc(c)}" loading="lazy" decoding="async"></button><figcaption><i></i>${esc(c)}</figcaption></figure>`;
+document.querySelectorAll(".cols[data-set]").forEach(g=>{const L=P[g.dataset.set];g.innerHTML=[0,1,2].map(k=>"<div>"+L.filter(x=>x[4]===k).map(fig).join("")+"</div>").join("")});
+document.querySelectorAll(".bento[data-set]").forEach(g=>{g.innerHTML=P[g.dataset.set].map(([f,c,sz,cat])=>`<figure class="ph ${sz}"${cat?` data-cat="${cat}"`:""}><button type="button" data-src="${src(f)}" data-cap="${esc(c)}"><img src="${src(f)}" alt="${esc(c)}" loading="lazy" decoding="async"></button><figcaption><i></i>${esc(c)}</figcaption></figure>`).join("")});
+let fn=0;const order=[];document.querySelectorAll(".cols[data-set],.bento[data-set]").forEach(g=>{P[g.dataset.set].forEach(x=>order.push(src(x[0])))});
+
+const DIM={"img/p/koushol-cover.jpg": [1150, 680], "img/p/tr-bridge.jpg": [862, 1150], "img/p/ld-gba.jpg": [852, 610], "img/p/ld-ashraeflyer.jpg": [1150, 1009], "img/p/sp-team.jpg": [1150, 862], "img/p/ld-camsflyer.jpg": [1080, 1080], "img/p/tr-beach.jpg": [862, 1150], "img/p/sa-coils.jpg": [925, 1150], "img/p/bbq3.jpg": [1150, 862], "img/p/kite3.jpg": [1150, 862], "img/p/tr-bench.jpg": [1150, 862], "img/p/tr-house.jpg": [862, 1150], "img/p/wl-banner.jpg": [1280, 853], "img/p/it-talk.jpg": [720, 896], "img/p/tr-cox2.jpg": [862, 1150], "img/p/th-door.jpg": [852, 1150], "img/p/tr-rock.jpg": [862, 1150], "img/p/sp-trophy.jpg": [862, 1150], "img/p/cnc1.jpg": [1150, 862], "img/p/bbq2.jpg": [862, 1150], "img/p/th-result.jpg": [1150, 862], "img/p/mb-gate.jpg": [1150, 862], "img/p/wl-campus.jpg": [832, 1056], "img/p/mb-sea.jpg": [1150, 862], "img/p/ld-dept.jpg": [1150, 766], "img/p/th-title.jpg": [1150, 862], "img/p/hero.jpg": [1129, 1500], "img/p/ld-aud.jpg": [1150, 589], "img/p/ld-scbaflyer.jpg": [1080, 1080], "img/p/bbq1.jpg": [1150, 862], "img/p/icm-banner.jpg": [1150, 865], "img/p/ld-gbaflyer.jpg": [813, 1150], "img/p/mb-jetty.jpg": [1150, 862], "img/p/mb-ihi.jpg": [1150, 862], "img/p/icm-talk.jpg": [865, 1150], "img/p/wl-group.jpg": [1280, 853], "img/p/ld-agm.jpg": [1150, 862], "img/p/mb-plant.jpg": [960, 1280], "img/p/tr-sea.jpg": [865, 1150], "img/p/sp-trophy2.jpg": [960, 959], "img/p/kite1.jpg": [960, 1280], "img/p/startup.jpg": [975, 724], "img/p/wl-pcb.jpg": [1150, 810], "img/p/mb-dcs2.jpg": [1150, 862], "img/p/ld-speech.jpg": [706, 941], "img/p/tr-ship.jpg": [862, 1150], "img/p/mb-stack.jpg": [862, 1150], "img/p/sp-flag.jpg": [862, 1150], "img/p/ld-ashrae.jpg": [1150, 766], "img/p/mb-cert.jpg": [1150, 862], "img/p/sp-group.jpg": [1150, 862], "img/p/wl-welcome.jpg": [540, 792], "img/p/mb-hall.jpg": [862, 1150], "img/p/ld-hall.jpg": [1150, 866], "img/p/ld-menu.jpg": [715, 1150], "img/p/mb-dcs.jpg": [1280, 960], "img/p/mb-team.jpg": [1150, 862], "img/p/cnc3.jpg": [1150, 862], "img/p/sp-lead.jpg": [960, 1280], "img/p/sp-cricket.jpg": [1150, 862], "img/p/icm-group.jpg": [1150, 646], "img/p/tr-stm.jpg": [862, 1150], "img/p/icm-cert.jpg": [1300, 1258], "img/p/ld-crests.jpg": [1150, 862], "img/p/tr-cox.jpg": [961, 1280], "img/p/tr-scarf.jpg": [862, 1150], "img/p/wl-me.jpg": [516, 784], "img/p/ex-1.jpg": [1150, 862], "img/p/ld-hvac.jpg": [865, 1150], "img/p/mb-fork.jpg": [862, 1150], "img/p/sp-turf.jpg": [862, 1150], "img/p/cnc2.jpg": [862, 1150], "img/p/ld-dining.jpg": [1150, 862], "img/c-scba.jpg": [1500, 1061], "img/c-icmiee.jpg": [1500, 1062], "img/portrait.jpg": [960, 1280], "img/poster.jpg": [960, 1280], "img/bg-dark.jpg": [2400, 1500], "img/c-ashrae-hvac.jpg": [1079, 854], "img/c-cams.jpg": [1500, 1061], "img/c-gba.jpg": [1500, 1061], "img/hero.jpg": [1080, 813], "img/c-ashrae-ec.jpg": [1500, 1010], "img/campus.jpg": [960, 1280], "img/c-gba-crest.jpg": [735, 993], "img/startup.jpg": [1041, 893], "img/bg-light.jpg": [2400, 1500], "img/c-bijoy.jpg": [1500, 1061]};
+const packGrid=()=>{document.querySelectorAll(".bento").forEach(g=>{if(g.classList.contains("stack"))return;const W=g.clientWidth;if(!W)return;const gap=parseFloat(getComputedStyle(g).columnGap)||12;
+  const H=W<640?170:(g.dataset.set==="research"?300:g.dataset.set==="lead"?250:235);
+  const items=[...g.querySelectorAll(".ph")].filter(f=>!f.hidden).map(f=>{const im=f.querySelector("img");const d=DIM[im.getAttribute("src")]||[4,3];let a=d[0]/d[1];if(a<0.78)a=0.78;if(a>2.2)a=2.2;return{f,im,a}});
+  if(items.length===1){const it=items[0];const w=Math.min(W,(W<640?420:600)*it.a);it.f.style.width=w+"px";it.im.parentNode.style.height=(w/it.a)+"px";return}
+  const n=items.length,A=items.map(i=>i.a),tot=A.reduce((x,y)=>x+y,0);
+  let k=Math.max(1,Math.round(tot*H/W));k=Math.min(k,n);const tgt=tot/k;
+  const pre=[0];A.forEach(x=>pre.push(pre[pre.length-1]+x));
+  const C=Array.from({length:k+1},()=>new Array(n+1).fill(Infinity)),P=Array.from({length:k+1},()=>new Array(n+1).fill(0));C[0][0]=0;
+  for(let r=1;r<=k;r++)for(let j=r;j<=n;j++)for(let i=r-1;i<j;i++){const c=C[r-1][i]+Math.pow(pre[j]-pre[i]-tgt,2);if(c<C[r][j]){C[r][j]=c;P[r][j]=i}}
+  const cuts=[];let j=n;for(let r=k;r>0;r--){const i=P[r][j];cuts.unshift([i,j]);j=i}
+  cuts.forEach(([i,j])=>{const row=items.slice(i,j);const sm=pre[j]-pre[i];const h=Math.min((W-gap*(row.length-1)-1)/sm,H*1.9);row.forEach(it=>{it.f.style.width=(Math.floor(it.a*h*1000)/1000)+"px";it.im.parentNode.style.height=h+"px"})})});
+  document.querySelectorAll(".cols .ph img").forEach(im=>{const d=DIM[im.getAttribute("src")];if(d&&d[1]/d[0]>1.3)im.style.aspectRatio="0.8"})};
+window.__DIM=DIM;window.packGrid=packGrid;packGrid();addEventListener("load",packGrid);{let lw=new Map();const ro=new ResizeObserver(es=>{let ch=false;es.forEach(e=>{const w=Math.round(e.contentRect.width);if(lw.get(e.target)!==w){lw.set(e.target,w);ch=true}});if(ch){clearTimeout(window.__pg);window.__pg=setTimeout(packGrid,60)}});document.querySelectorAll(".bento").forEach(g=>ro.observe(g))}
+document.fonts&&document.fonts.ready.then(packGrid);
+
+{const Y=document.querySelector(".years");if(Y){const sp=document.createElement("div");sp.className="spine";
+  Y.querySelectorAll(".yr").forEach(yr=>{const y=yr.querySelector("h3").textContent.trim();const its=[...yr.querySelectorAll("li")];
+    const h=document.createElement("div");h.className="sp-year";h.innerHTML=`<span>${y}<small>${its.length} ${its.length===1?"milestone":"milestones"}</small></span>`;sp.appendChild(h);
+    const g=document.createElement("div");g.className="sp-items";
+    its.forEach((li,k)=>{const d=document.createElement("div");d.className="sp-it "+li.className+" "+(k%2?"R":"L")+(k===1?" off":"");d.innerHTML=li.innerHTML;g.appendChild(d)});sp.appendChild(g)});
+  Y.replaceWith(sp)}}
+const cats=[["all","All"],["sport","Sport"],["campus","Campus"],["hobby","Kites"],["travel","Travel"]];
+const lifeG=document.querySelector('.bento[data-set="life"]'),chips=document.getElementById("chips");
+const count=c=>c==="all"?P.life.length:P.life.filter(x=>x[3]===c).length;
+chips.innerHTML=cats.map(([k,l],i)=>`<button type="button" data-k="${k}" aria-pressed="${i===0}">${l}<b>${count(k)}</b></button>`).join("");
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;chips.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));let d=0;lifeG.querySelectorAll(".ph").forEach(f=>{const on=b.dataset.k==="all"||f.dataset.cat===b.dataset.k;f.hidden=!on;f.classList.remove("pop");if(on&&!RM){f.style.animationDelay=(d++*35)+"ms";void f.offsetWidth;f.classList.add("pop")}});packGrid()});
+const strip=document.getElementById("strip");
+strip.innerHTML=certs.map(([f,t,d])=>`<figure><button type="button" data-src="img/${f}" data-cap="${esc(t+" · "+d)}"><img src="img/${f}" alt="Certificate: ${esc(t)}"></button><figcaption><b>${esc(t)}</b>${esc(d)}</figcaption></figure>`).join("");
+const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap");
+let list=[],cur=0;
+const show=i=>{cur=(i+list.length)%list.length;const b=list[cur];lbImg.style.animation="none";void lbImg.offsetWidth;lbImg.style.animation="";lbImg.src=b.dataset.src;lbImg.alt=b.dataset.cap;lbCap.textContent=b.dataset.cap};
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-src]");if(!b)return;const scope=b.closest(".bento,.strip,.thumbs,.cols,.sq")||document;list=[...scope.querySelectorAll("button[data-src]")].filter(x=>!x.closest("[hidden]"));show(list.indexOf(b));try{lb.showModal()}catch(err){lb.setAttribute("open","")}});
+const close=()=>{try{lb.close()}catch(err){lb.removeAttribute("open")}};
+document.getElementById("lbClose").addEventListener("click",close);
+document.getElementById("lbPrev").addEventListener("click",()=>show(cur-1));
+document.getElementById("lbNext").addEventListener("click",()=>show(cur+1));
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)});
+lb.addEventListener("click",e=>{if(e.target===lb)close()});
+
+
+/* rotating research topic under the name */
+{const r=document.getElementById("rot"),T=["Composite Materials","Machine Learning for Materials","Metallurgy and Microstructure","Lithium-Ion Batteries"];let i=0;
+if(r&&!RM)setInterval(()=>{r.classList.remove("in");r.classList.add("out");setTimeout(()=>{i=(i+1)%T.length;r.textContent=T[i];r.classList.remove("out");void r.offsetWidth;r.classList.add("in")},320)},2800);}
+/* specular highlight follows the pointer on buttons */
+/* numbers: count up when seen, tilt with the pointer */
+{const RMn=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;io.unobserve(en.target);const b=en.target,n=+b.dataset.n;if(RMn||n<2)return;const t0=performance.now(),D=1100+n*12;
+   const step=t=>{const x=Math.min(1,(t-t0)/D),e=1-Math.pow(1-x,4);b.textContent=Math.round(n*e);if(x<1)requestAnimationFrame(step)};b.textContent="0";requestAnimationFrame(step)}),{threshold:.6});
+ document.querySelectorAll(".num b[data-n]").forEach(b=>io.observe(b));
+}
+document.addEventListener("pointermove",e=>{const b=e.target.closest(".btn,.sp-year span,.sp-it");if(!b)return;const r=b.getBoundingClientRect();b.style.setProperty("--mx",((e.clientX-r.left)/r.width*100).toFixed(0)+"%");b.style.setProperty("--my",((e.clientY-r.top)/r.height*100).toFixed(0)+"%")},{passive:true});
+
+/* CAD thumbnails */
+const TH={servo:[["img/cad/servo-r1.jpg","The assembled servo, rendered from the 3D model"],["img/cad/servo-r2.jpg","Through the clear housing: gear train, output shaft and DC motor"],["img/cad/servo-r3.jpg","Exploded view of the servo"],["img/cad/servo-exploded.jpg","Exploded-view drawing with bill of materials"]],
+battery:[["img/cad/battery-r1.jpg","The assembled 4S2P module on its cold plate"],["img/cad/battery-r2.jpg","Exploded view: terminals, strips, holders, cells, thermal pad and cold plate"],["img/cad/battery-r3.jpg","Closer view of the exploded module: cells between the two holders, thermal pad and cold plate below"],["img/cad/battery-drawing.jpg","Exploded-view drawing with bill of materials"]],
+wankel:[["img/cad/wankel-r1.jpg","The assembled twin-rotor Wankel engine"],["img/cad/wankel-r2.jpg","Exploded view, following the SOLIDWORKS explode sequence"],["img/cad/wankel-r3.jpg","Seen from the rear: the rear rotor on the eccentric shaft, with its housing pulled away"],["img/cad/wankel-drawing.jpg","Exploded-view drawing with bill of materials"]],
+gate:[["img/cad/gate-1.jpg","CUET gate, front three-quarter view"],["img/cad/gate-2.jpg","Exploded: the glass roof, the three vent panes and the side pane lifted out of their frames"],["img/cad/gate-poster.jpg","Turntable render"]]};
+document.querySelectorAll(".thumbs[data-set]").forEach(t=>{t.innerHTML=TH[t.dataset.set].map(([f,c])=>`<button type="button" data-src="${f}" data-cap="${esc(c)}"><img src="${f}" alt="${esc(c)}" loading="lazy"></button>`).join("")});
+/* stage tabs */
+document.querySelectorAll(".stage-tabs").forEach(g=>g.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;g.querySelectorAll("button").forEach(x=>{const on=x===b;x.setAttribute("aria-pressed",on);const p=document.getElementById(x.dataset.pane);p.hidden=!on;const v=p.querySelector("video");if(v){if(on){v.play().catch(()=>{})}else v.pause()}});window.dispatchEvent(new Event("resize"))}));
+/* nav pill follows the section in view */
+const links=[...document.querySelectorAll(".links a")],pill=document.querySelector(".pill"),lk=document.querySelector(".links");
+const movePill=a=>{if(!a){pill.style.width="0";links.forEach(x=>x.classList.remove("on"));return}pill.style.width=a.offsetWidth+"px";pill.style.transform=`translateX(${a.offsetLeft}px)`;links.forEach(x=>x.classList.toggle("on",x===a));const r=a.offsetLeft-lk.clientWidth/2+a.offsetWidth/2;lk.scrollTo({left:r,behavior:RM?"auto":"smooth"})};
+const secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+let cur2=null,tick=false;const upd=()=>{tick=false;const y=innerHeight*.35;let hit=null;secs.forEach((x,i)=>{const r=x.getBoundingClientRect();if(r.top<=y&&r.bottom>y)hit=links[i]});if(hit!==cur2){cur2=hit;movePill(hit)}};
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",()=>{cur2=undefined;upd()});upd();
+/* tilt + reflection on photos, fine pointers only */
+if(!RM&&matchMedia("(hover:hover) and (pointer:fine)").matches){
+document.addEventListener("pointermove",e=>{const f=e.target.closest(".ph");document.querySelectorAll(".ph.live").forEach(x=>{if(x!==f){x.classList.remove("live");x.style.removeProperty("--rx");x.style.removeProperty("--ry")}});if(!f)return;const r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;f.classList.add("live");f.style.setProperty("--ry",((x-.5)*7).toFixed(2)+"deg");f.style.setProperty("--rx",((.5-y)*7).toFixed(2)+"deg");const b=f.querySelector("button");b.style.setProperty("--mx",(x*100).toFixed(1)+"%");b.style.setProperty("--my",(y*100).toFixed(1)+"%")},{passive:true});
+document.addEventListener("pointerleave",()=>document.querySelectorAll(".ph.live").forEach(x=>{x.classList.remove("live");x.style.removeProperty("--rx");x.style.removeProperty("--ry")}));}
+/* swipe in the viewer: rubber band at the ends, drag down to close */
+{let sx=0,sy=0,dx=0,dy=0,drag=false;const im=lbImg;
+const rub=(v,lim)=>Math.sign(v)*lim*(1-Math.exp(-Math.abs(v)/lim));
+im.addEventListener("pointerdown",e=>{drag=true;sx=e.clientX;sy=e.clientY;dx=dy=0;im.classList.remove("snap");im.setPointerCapture(e.pointerId)});
+im.addEventListener("pointermove",e=>{if(!drag)return;dx=e.clientX-sx;dy=e.clientY-sy;const vert=Math.abs(dy)>Math.abs(dx);const tx=vert?0:(list.length>1?dx:rub(dx,60)),ty=vert?Math.max(0,dy):0;im.style.transform=`translate(${tx}px,${ty}px) scale(${1-Math.min(ty,300)/1500})`;im.style.opacity=String(1-Math.min(ty,300)/500)});
+const end=()=>{if(!drag)return;drag=false;im.classList.add("snap");if(dy>120&&Math.abs(dy)>Math.abs(dx)){close()}else if(Math.abs(dx)>70&&list.length>1){show(cur+(dx<0?1:-1))}im.style.transform="";im.style.opacity=""};
+im.addEventListener("pointerup",end);im.addEventListener("pointercancel",end);}
+
+const step=d=>{const f=strip.querySelector("figure");const w=f?f.getBoundingClientRect().width+16:300;strip.scrollBy({left:d*w,behavior:"smooth"})};
+document.getElementById("prev").addEventListener("click",()=>step(-1));
+document.getElementById("next").addEventListener("click",()=>step(1));
+strip.tabIndex=0;strip.setAttribute("aria-label","Certificates");
+strip.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){step(1);e.preventDefault()}if(e.key==="ArrowLeft"){step(-1);e.preventDefault()}});
+const bars=[...document.querySelectorAll(".bar")];
+bars.forEach(b=>{b.style.left=b.dataset.l+"%";b.style.width="0%"});
+const RMb=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const countV=(v,delay)=>{if(!v||v.dataset.done)return;v.dataset.done=1;const t=v.textContent,m=t.match(/^([−-]?)(\d+(?:\.\d+)?)(.*)$/);if(!m||RMb)return;
+  const sign=m[1],n=parseFloat(m[2]),dec=(m[2].split(".")[1]||"").length,rest=m[3],from=n>100?Math.floor(n*0.95):0,D=1100;
+  v.textContent=sign+from.toFixed(dec)+rest;setTimeout(()=>{const t0=performance.now();const st=x=>{const k=Math.min(1,(x-t0)/D),e=1-Math.pow(1-k,3);v.textContent=sign+(from+(n-from)*e).toFixed(dec)+rest;if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)},delay)};
+const growRow=r=>{const b=r.querySelector(".bar");if(!b||b.classList.contains("go"))return;const rows=[...r.parentElement.querySelectorAll(":scope>.row")],i=Math.max(0,rows.indexOf(r)),d=RMb?0:i*160;
+  b.style.transitionDelay=d+"ms";b.style.setProperty("--d",d+"ms");b.classList.add("go");b.style.width=b.dataset.w+"%";r.classList.add("on");countV(r.querySelector(".v"),d)};
+const rowsAll=[...new Set(bars.map(b=>b.closest(".row")).filter(Boolean))];
+const iob=("IntersectionObserver" in window)?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){growRow(x.target);iob.unobserve(x.target)}}),{threshold:.6}):null;
+if(iob)rowsAll.forEach(r=>iob.observe(r));else rowsAll.forEach(growRow);
+setTimeout(()=>rowsAll.forEach(r=>{const b=r.querySelector(".bar");if(b&&!b.classList.contains("go")&&r.getBoundingClientRect().top<innerHeight)growRow(r)}),3000);
+const gpa=[3.52,3.41,3.52,3.81,4.00,3.96,4.00,3.82];
+const s=document.getElementById("gpaSvg");
+const draw=()=>{
+const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+const narrow=W<520,m={l:42,r:12,t:62,b:40};
+const iw=W-m.l-m.r,ih=H-m.t-m.b,n=gpa.length,cw=iw/n;
+const y=v=>m.t+ih*(4.0-v)/(4.0-3.0);
+let g="";
+[3.0,3.25,3.5,3.75,4.0].forEach(v=>{g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--hair)"/>`;if(!narrow||v%0.5===0)g+=`<text x="${m.l-8}" y="${y(v)+5}" text-anchor="end" style="fill:var(--mute)">${v.toFixed(v%0.5?2:1)}</text>`});
+gpa.forEach((v,i)=>{const x=m.l+i*cw,hot=i>=4;
+g+=`<rect x="${x+1}" y="${y(v)}" width="${cw-2}" height="${y(3.0)-y(v)}" fill="${hot?"var(--blue)":"color-mix(in srgb,var(--blue) 30%,var(--bg))"}"/>`;
+g+=`<text x="${x+cw/2}" y="${y(v)-8}" text-anchor="middle" style="font-weight:600${v===4?";fill:var(--red)":""}">${narrow?v.toFixed(2).slice(1):v.toFixed(2)}</text>`;
+g+=`<text x="${x+cw/2}" y="${H-m.b+20}" text-anchor="middle" style="fill:var(--mute)">${narrow?(i+1):"Term "+(i+1)}</text>`});
+const x5=m.l+4*cw,ya=y(3.94);
+g+=`<line x1="${x5}" x2="${W-m.r}" y1="${ya}" y2="${ya}" stroke="var(--red)" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(3.0)}" y2="${y(3.0)}" stroke="var(--line)" stroke-width="1.5"/>`;
+g+=`<text x="${m.l}" y="18" style="font-weight:600">Final two years average 3.94</text><text x="${m.l}" y="34" style="fill:var(--mute);font-size:13px">Dark bars: terms 5 to 8. Axis starts at 3.0.</text>`;
+s.innerHTML=g};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+<script>
+{
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const CDN="cad/lib/";
+const load=src=>new Promise((r,j)=>{const t=document.createElement("script");t.src=src;t.onload=r;t.onerror=j;document.head.appendChild(t)});
+let lib=null;
+const getLib=()=>lib||(lib=load(CDN+"three.min.js").then(()=>Promise.all(["GLTFLoader.js","OrbitControls.js","RoomEnvironment.js","BufferGeometryUtils.js"].map(f=>load(CDN+f)))));
+const PAL={motor:[0x9aa3ad,0xb5652e,0x3b4048,0x2f4fd6,0xc49a3a,0x6f7a86],gate:[0xbdb7ad,0xb3ada3,0x6e4f3d,0xc6c1b8]};
+function init(el){
+  const T=THREE;if(T.ColorManagement)T.ColorManagement.legacyMode=false;
+  const wrap=el.closest(".pane"),slider=wrap.querySelector("input[type=range]"),spin=wrap.querySelector(".vauto"),reset=wrap.querySelector(".vreset");
+  const nm=el.dataset.model,outdoor=el.dataset.tone==="gate";
+  const isDark=()=>document.documentElement.dataset.theme!=="light";
+  const R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:!!window.__RENDER});R.setPixelRatio(Math.min(devicePixelRatio,2));
+  R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=outdoor?.82:.9;R.physicallyCorrectLights=false;
+  R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.setClearColor(0x000000,0);
+  el.appendChild(R.domElement);
+  const sc=new T.Scene(),pm=new T.PMREMGenerator(R);sc.environment=pm.fromScene(new T.RoomEnvironment(),.04).texture;
+  const fogCol=()=>0xf2f4f7;
+  if(!outdoor){sc.fog=new T.Fog(fogCol(),5.5,11)}
+  new MutationObserver(()=>{if(sc.fog)sc.fog.color.set(fogCol())}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+  const cam=new T.PerspectiveCamera(30,1,.01,100);
+  const ctl=new T.OrbitControls(cam,R.domElement);ctl.enableDamping=true;ctl.dampingFactor=.08;ctl.enablePan=false;ctl.autoRotate=!RM&&!window.__RENDER;ctl.autoRotateSpeed=.8;ctl.minDistance=1.6;ctl.maxDistance=10;ctl.maxPolarAngle=Math.PI*.49;
+  const key=new T.DirectionalLight(outdoor?0xfff0d6:0xffffff,outdoor?1.7:1.25);key.position.set(outdoor?2.8:2.5,outdoor?5:4,outdoor?3.2:3);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.radius=outdoor?3:6;key.shadow.bias=-.0004;key.shadow.normalBias=.01;
+  Object.assign(key.shadow.camera,{left:-2.6,right:2.6,top:2.6,bottom:-2.6,near:.5,far:14});sc.add(key);
+  const fill=new T.DirectionalLight(outdoor?0xcfe4ff:0xe8eeff,outdoor?.5:.45);fill.position.set(-3,1.5,-2);sc.add(fill);
+  sc.add(outdoor?new T.HemisphereLight(0xcfe8ff,0x6d8f4c,.55):new T.HemisphereLight(0xffffff,0xd8dde4,.35));
+  const HOME={gate:[2.4,1.3,3.9],dc:[3.7,1.9,4.3],servo:[3.5,2.1,4.3],battery:[3.1,2.4,3.9],wankel:[3.4,1.7,3.9]},home=new T.Vector3(...(HOME[nm]||[3.4,1.8,4]));
+  cam.position.copy(home);ctl.target.set(0,0,0);
+  const TL=new T.TextureLoader(),tex=(f,s)=>{const t=TL.load("cad/tex/"+f,undefined,undefined,()=>{try{sc.traverse(o=>{const m=o.material;if(!m)return;for(const k of ["map","normalMap","roughnessMap","bumpMap"])if(m[k]===t){m[k]=null;if(k==="map"&&/brick/.test(f))m.color&&m.color.set(0xa9492b);m.needsUpdate=true}})}catch(e){}});t.wrapS=t.wrapT=T.RepeatWrapping;if(s)t.encoding=T.sRGBEncoding;t.anisotropy=8;return t};
+  const FR=(m,k,rim)=>{const rc=new T.Color(rim);m.onBeforeCompile=sh=>{sh.uniforms.frK={value:k};sh.uniforms.frC={value:rc};sh.fragmentShader="uniform float frK;uniform vec3 frC;\n"+sh.fragmentShader.replace("#include <output_fragment>","float frT=pow(1.0-abs(dot(normalize(normal),normalize(vViewPosition))),2.6);diffuseColor.a=clamp(diffuseColor.a+frT*frK,0.0,0.97);outgoingLight=mix(outgoingLight,frC*0.55+outgoingLight*0.45,frT*0.6);\n#include <output_fragment>")};m.customProgramCacheKey=()=>"fr"+k;return m};
+  const MK={
+    concrete:()=>new T.MeshStandardMaterial({color:0xebe5da,map:tex("concrete.jpg",1),roughness:.86}),
+    brick:()=>new T.MeshStandardMaterial({map:tex("brick_albedo.jpg",1),normalMap:tex("brick_normal.png"),normalScale:new T.Vector2(1.2,1.2),roughness:.9}),
+    glass:()=>new T.MeshPhysicalMaterial({color:0x4f9ff0,roughness:.05,metalness:.1,transparent:true,opacity:.5,depthWrite:false,envMapIntensity:2.2,clearcoat:1,clearcoatRoughness:.03,side:T.DoubleSide}),
+    steel:()=>new T.MeshStandardMaterial({color:0xf2f4f7,metalness:.5,roughness:.3}),
+    alu:()=>new T.MeshPhysicalMaterial({color:0xc9ced4,metalness:1,roughness:.32,clearcoat:.3}),
+    chrome:()=>new T.MeshStandardMaterial({color:0xe4e8ed,metalness:1,roughness:.14}),
+    dark:()=>new T.MeshStandardMaterial({color:0x2b2f36,metalness:.6,roughness:.38}),
+    black:()=>new T.MeshStandardMaterial({color:0x17191d,metalness:.2,roughness:.55}),
+    brass:()=>new T.MeshStandardMaterial({color:0xc9a243,metalness:1,roughness:.3}),
+    copper:()=>new T.MeshStandardMaterial({color:0xc8744a,metalness:1,roughness:.3}),
+    ceramic:()=>new T.MeshPhysicalMaterial({color:0xf1ece2,roughness:.25,clearcoat:.8}),
+    red:()=>new T.MeshPhysicalMaterial({color:0xc2261c,metalness:.3,roughness:.35,clearcoat:1,clearcoatRoughness:.1}),
+    blue:()=>new T.MeshPhysicalMaterial({color:0x1d2fc4,metalness:.05,roughness:.32,clearcoat:1,clearcoatRoughness:.12}),
+    cream:()=>new T.MeshPhysicalMaterial({color:0xe9d9a6,roughness:.45,clearcoat:.4}),
+    sand:()=>new T.MeshPhysicalMaterial({color:0xd8c189,roughness:.45,clearcoat:.4}),
+    pink:()=>new T.MeshPhysicalMaterial({color:0xe7a3a0,roughness:.45,clearcoat:.4}),
+    mint:()=>new T.MeshPhysicalMaterial({color:0x9fd6a4,roughness:.45,clearcoat:.4}),
+    pcb:()=>new T.MeshPhysicalMaterial({color:0x13853a,roughness:.5,clearcoat:.6}),
+    bluet:()=>FR(new T.MeshPhysicalMaterial({color:0x1d3cff,emissive:0x1631c8,roughness:.06,metalness:0,transparent:true,opacity:.56,depthWrite:false,specularIntensity:.8,clearcoat:1,clearcoatRoughness:.02,envMapIntensity:1.1,side:T.DoubleSide}),.36,0x1f3fe0),
+    cleart:()=>FR(new T.MeshPhysicalMaterial({color:0xcfdcff,emissive:0x060c22,roughness:.03,metalness:0,transparent:true,opacity:.2,depthWrite:false,specularIntensity:1,clearcoat:1,clearcoatRoughness:.02,envMapIntensity:2.8,side:T.DoubleSide}),.5,0x7f9cff),
+    green:()=>new T.MeshPhysicalMaterial({color:0x1fc93a,roughness:.35,clearcoat:.8}),
+    salmon:()=>new T.MeshPhysicalMaterial({color:0xb5615a,roughness:.45,clearcoat:.4}),
+    pearl:()=>new T.MeshPhysicalMaterial({color:0xdfe3e8,roughness:.4,clearcoat:.5}),
+    brushed:()=>new T.MeshPhysicalMaterial({color:0x8e98a3,metalness:.9,roughness:.36,clearcoat:.2}),
+    wrap:()=>new T.MeshPhysicalMaterial({color:0x0c5f6b,roughness:.28,clearcoat:1,clearcoatRoughness:.08}),
+    nickel:()=>new T.MeshStandardMaterial({color:0xd4d2cc,metalness:1,roughness:.22}),
+    plastic:()=>new T.MeshPhysicalMaterial({color:0x1b1d21,roughness:.55,clearcoat:.3}),
+    pad:()=>new T.MeshStandardMaterial({color:0x8c939c,roughness:.9}),
+    coolant:()=>new T.MeshPhysicalMaterial({color:0x2a8cff,emissive:0x0a2a66,roughness:.1,transparent:true,opacity:.7,clearcoat:1}),
+    olive:()=>new T.MeshStandardMaterial({color:0x9c8644,metalness:.85,roughness:.32}),
+    gunmetal:()=>new T.MeshStandardMaterial({color:0x4b4e54,metalness:.75,roughness:.36})
+  };
+  const cache={},mat=k=>{if(typeof k==="number")return new T.MeshStandardMaterial({color:k,metalness:.4,roughness:.38});if(!cache[k]){cache[k]=MK[k]();if(nm==="wankel"||nm==="servo"||nm==="battery")cache[k].side=T.DoubleSide}return cache[k]};
+  const parts=[],pairs=[],spinners=[],deco=[];let FY=0,target=0,cur=0,G=null,K=1,refl=null,tAnim=0;
+  const onModel=g=>{
+    const meta=(window.__GLBM||{})[nm];
+    const root=g.scene;root.updateMatrixWorld(true);
+    const box=new T.Box3().setFromObject(root),c=box.getCenter(new T.Vector3()),sz=box.getSize(new T.Vector3()),k=(outdoor?2.6:2.3)/Math.max(sz.x,sz.y,sz.z);
+    const grp=new T.Group();root.position.sub(c);grp.add(root);grp.scale.setScalar(k);sc.add(grp);G=grp;K=k;
+    const floorY=-sz.y*k/2-.002;FY=floorY;
+    const ax=sz.x>=sz.y&&sz.x>=sz.z?new T.Vector3(1,0,0):sz.y>=sz.z?new T.Vector3(0,1,0):new T.Vector3(0,0,1);
+    const MOT=[0x9ea6af,0xb5652e,0x3a3f47,0x2f4fd6,0xc49a3a,0x7a8490];let i=0;
+    root.traverse(o=>{if(!o.isMesh)return;
+      const name=o.name||(o.parent&&o.parent.name),mm=meta&&meta[name];
+      if(!o.geometry.attributes.normal){if(meta&&T.BufferGeometryUtils&&T.BufferGeometryUtils.toCreasedNormals){o.geometry=T.BufferGeometryUtils.toCreasedNormals(o.geometry,Math.PI/6)}else o.geometry.computeVertexNormals()}o.geometry.computeBoundingBox();o.castShadow=true;o.receiveShadow=true;
+      o.material=mm?mat(mm.m):new T.MeshStandardMaterial({color:MOT[i++%MOT.length],metalness:.45,roughness:.35});
+      if(!meta){o.geometry.computeVertexNormals();o.material.polygonOffset=true;o.material.polygonOffsetFactor=1;o.material.polygonOffsetUnits=1;}
+      const clr=mm&&(mm.m==="cleart"||mm.m==="bluet");if(mm&&mm.m==="cleart")o.castShadow=false;
+      if(!meta||(mm&&mm.ed)){o.add(new T.LineSegments(new T.EdgesGeometry(o.geometry,28),new T.LineBasicMaterial({color:clr?0x17246e:0x14181f,transparent:true,opacity:clr?.5:mm&&mm.ed?.45:.3})));}
+      const pc=o.geometry.boundingBox.getCenter(new T.Vector3()).sub(c);
+      let d;if(mm&&mm.e){d=new T.Vector3(...mm.e)}else if(el.dataset.explode==="axis"){const a=ax.clone().multiplyScalar(pc.dot(ax));const r=pc.clone().sub(a);d=a.multiplyScalar(1.15).add(r.multiplyScalar(.6))}else{d=pc.clone().multiplyScalar(.55)}
+      if(mm&&mm.s)spinners.push({o,axis:new T.Vector3(...mm.s.a).normalize(),piv:new T.Vector3(...mm.s.p),rate:mm.s.r,ecc:mm.s.ecc?new T.Vector3(...mm.s.ecc):null,q0:o.quaternion.clone(),p0:o.position.clone()});
+      parts.push({o,base:o.position.clone(),d,ord:mm&&mm.o,ymin:o.geometry.boundingBox.min.y-c.y})});
+    if(outdoor){
+      const cv=document.createElement("canvas");cv.width=cv.height=256;const x=cv.getContext("2d"),gr=x.createRadialGradient(128,128,40,128,128,128);gr.addColorStop(0,"#fff");gr.addColorStop(.7,"#fff");gr.addColorStop(1,"#000");x.fillStyle=gr;x.fillRect(0,0,256,256);
+      const grass=new T.Mesh(new T.CircleGeometry(5.5,96),new T.MeshStandardMaterial({color:0x3d7d2b,roughness:1,alphaMap:new T.CanvasTexture(cv),transparent:true,depthWrite:false}));
+      grass.rotation.x=-Math.PI/2;grass.position.y=floorY-.004;grass.receiveShadow=true;sc.add(grass);
+      const pt=tex("concrete.jpg",1);pt.repeat.set(6,2);
+      const pave=new T.Mesh(new T.PlaneGeometry(sz.x*k*1.06,sz.z*k*1.5),new T.MeshStandardMaterial({color:0xa9a49b,map:pt,roughness:.95}));pave.rotation.x=-Math.PI/2;pave.position.y=floorY-.001;pave.receiveShadow=true;sc.add(pave);
+    }else{
+      const veil=new T.Mesh(new T.PlaneGeometry(40,40),new T.MeshBasicMaterial({color:fogCol(),transparent:true,opacity:.84,depthWrite:false}));veil.rotation.x=-Math.PI/2;veil.position.y=floorY;veil.renderOrder=2;sc.add(veil);deco.push(veil);
+      new MutationObserver(()=>veil.material.color.set(fogCol())).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+      const fl=new T.Mesh(new T.PlaneGeometry(40,40),new T.ShadowMaterial({opacity:.24,depthWrite:false}));fl.rotation.x=-Math.PI/2;fl.position.y=floorY+.001;fl.receiveShadow=true;fl.renderOrder=3;sc.add(fl);deco.push(fl);
+      refl=grp.clone(true);refl.scale.set(k,-k,k);refl.position.y=2*floorY;
+      refl.traverse(o=>{if(o.isMesh){o.castShadow=false;o.receiveShadow=false}if(o.isLineSegments)o.visible=false});
+      sc.add(refl);const ms=[],md=[];grp.traverse(o=>{if(o.isMesh)ms.push(o)});refl.traverse(o=>{if(o.isMesh)md.push(o)});ms.forEach((m,j)=>pairs.push([m,md[j]]));
+    }
+    const q=el.querySelector(".vload");if(q)q.remove();
+    (window.__READY=window.__READY||{})[nm]=true;
+  };
+  const fail=()=>{const q=el.querySelector(".vload");if(q)q.textContent="The 3D model could not load. Try the video tab."};
+  const b64u=b=>{const bin=atob(b),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u};
+  load("cad/"+nm+"-model.js").then(async()=>{let u;
+    if(window.__GLBZ&&window.__GLBZ[nm]){const z=b64u(window.__GLBZ[nm]);const ds=new Blob([z]).stream().pipeThrough(new DecompressionStream("deflate"));u=new Uint8Array(await new Response(ds).arrayBuffer())}
+    else u=b64u(window.__GLB[nm]);
+    new T.GLTFLoader().parse(u.buffer,"",onModel,fail)}).catch(fail);
+  const size=()=>{const w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
+  const ro=new ResizeObserver(size);ro.observe(el);size();
+  slider.addEventListener("input",()=>{target=slider.value/100});
+  ctl.addEventListener("start",()=>{ctl.autoRotate=false;spin.setAttribute("aria-pressed","false")});
+  spin.addEventListener("click",()=>{ctl.autoRotate=!ctl.autoRotate;spin.setAttribute("aria-pressed",String(ctl.autoRotate))});
+  reset.addEventListener("click",()=>{cam.position.copy(home);ctl.target.set(0,0,0);slider.value=0;target=0;ctl.autoRotate=!RM;spin.setAttribute("aria-pressed",String(!RM))});
+  const stg=(p)=>{if(!p.ord)return cur;const x=Math.min(1,Math.max(0,(cur-p.ord[0])/(p.ord[1]-p.ord[0])));return x*x*(3-2*x)+(cur>1?cur-1:0)};
+  const apply=()=>{for(const p of parts)p.o.position.copy(p.base).addScaledVector(p.d,stg(p));
+    for(const s of spinners){const ang=tAnim*s.rate;const qq=new T.Quaternion().setFromAxisAngle(s.axis,ang);s.o.quaternion.copy(qq).multiply(s.q0);
+      const rel=s.p0.clone().sub(s.piv).applyQuaternion(qq).add(s.piv);let off=new T.Vector3();if(s.ecc){off=s.ecc.clone().applyAxisAngle(s.axis,ang*3).sub(s.ecc)}
+      const ex=s.o.position.clone().sub(s.p0);s.o.position.copy(rel).add(off).add(ex)}
+    if(G){const sc2=K*(1-.36*Math.max(0,cur));G.scale.setScalar(sc2);let lo=Infinity;for(const p of parts){const v=p.ymin+p.d.y*stg(p);if(v<lo)lo=v}
+      const lift=Math.max(0,FY+.004-sc2*lo);G.position.y=lift;
+      if(refl){refl.scale.set(sc2,-sc2,sc2);refl.position.y=2*FY-lift;for(const [a2,b2] of pairs){b2.position.copy(a2.position);b2.quaternion.copy(a2.quaternion)}}}};
+  (window.__DRAW=window.__DRAW||{})[nm]=(mode,extra)=>{if(extra)for(const p of parts){const n=p.o.name||(p.o.parent&&p.o.parent.name);if(extra[n])p.o.position.add(new T.Vector3(...extra[n]))}if(mode==="shade"){deco.forEach(d=>d.visible=false);if(refl)refl.visible=false;sc.fog=null;sc.background=null;R.setClearColor(0xffffff,1);R.render(sc,cam);const w=R.domElement.clientWidth,h=R.domElement.clientHeight;return parts.map(p=>{const c=p.o.geometry.boundingBox.getCenter(new T.Vector3());p.o.localToWorld(c);c.project(cam);return{n:p.o.name||(p.o.parent&&p.o.parent.name),x:(c.x+1)/2*w,y:(1-c.y)/2*h}})}const W=mode==="normal"?new T.MeshNormalMaterial({side:T.DoubleSide}):new T.MeshBasicMaterial({color:0xffffff,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1,side:T.DoubleSide});
+    for(const p of parts){p.o.material=W;if(mode==="normal"){p.o.children.filter(c=>c.isLineSegments).forEach(c=>c.visible=false);continue}p.o.children.filter(c=>c.isLineSegments).forEach(c=>c.visible=true);if(!p.o.userData.dl){p.o.children.filter(c=>c.isLineSegments).forEach(c=>p.o.remove(c));p.o.add(new T.LineSegments(new T.EdgesGeometry(p.o.geometry,24),new T.LineBasicMaterial({color:0x111111})));p.o.userData.dl=1}}
+    deco.forEach(d=>d.visible=false);if(refl)refl.visible=false;sc.fog=null;R.setClearColor(0xffffff,1);R.toneMapping=T.NoToneMapping;R.render(sc,cam);
+    const w=R.domElement.clientWidth,h=R.domElement.clientHeight;
+    return parts.map(p=>{const c=p.o.geometry.boundingBox.getCenter(new T.Vector3());p.o.localToWorld(c);c.project(cam);return{n:p.o.name||(p.o.parent&&p.o.parent.name),x:(c.x+1)/2*w,y:(1-c.y)/2*h}})};
+  (window.__VIEWS=window.__VIEWS||{})[nm]=(p,ex,t)=>{if(ex!=null){cur=target=ex}if(t!=null)tAnim=t;apply();const ty=G?G.position.y*.55:0;cam.position.set(p[0],p[1]+ty,p[2]);ctl.target.set(0,ty,0);ctl.update();if(sc.fog){const dd=cam.position.distanceTo(ctl.target);sc.fog.near=dd+1.2;sc.fog.far=dd+6.5}R.render(sc,cam)};
+  let vis=true,vel=0,last=performance.now();new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(el);
+  const loop=()=>{requestAnimationFrame(loop);if(window.__RENDER||!vis||el.offsetParent===null)return;const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;
+    if(RM){cur=target}else{vel+=(target-cur)*.12;vel*=.72;cur+=vel}
+    if(spinners.length&&!RM)tAnim+=dt;
+    apply();if(G){const ty=G.position.y*.55,dy=(ty-ctl.target.y)*.12;ctl.target.y+=dy;cam.position.y+=dy}ctl.update();if(sc.fog){const dd=cam.position.distanceTo(ctl.target);sc.fog.near=dd+1.2;sc.fog.far=dd+6.5}R.render(sc,cam)};
+  loop();
+}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);getLib().then(()=>init(e.target)).catch(()=>{const q=e.target.querySelector(".vload");if(q)q.textContent="The 3D viewer could not load. Try the video tab."})}),{rootMargin:"300px"});
+document.querySelectorAll(".viewer").forEach(v=>io.observe(v));
+}
+</script>
+</body>
+</html>
